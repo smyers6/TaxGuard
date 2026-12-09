@@ -1,0 +1,106 @@
+Company,Exception code,Item,Risk,Rule,Finding,Action,Owner
+SYN-22-1,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-22-2,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-22-3,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-23-1,BUSINESS_PURPOSE,rent,HOLD,R162,Documented business purpose required,Obtain and reconcile evidence,Tax reviewer
+SYN-23-2,BUSINESS_PURPOSE,rent,HOLD,R162,Documented business purpose required,Obtain and reconcile evidence,Tax reviewer
+SYN-23-3,BUSINESS_PURPOSE,rent,HOLD,R162,Documented business purpose required,Obtain and reconcile evidence,Tax reviewer
+SYN-24-1,ORDINARY_VERIFIED,rent,HOLD,R162,"Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation",Obtain and reconcile evidence,Tax reviewer
+SYN-24-2,ORDINARY_VERIFIED,rent,HOLD,R162,"Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation",Obtain and reconcile evidence,Tax reviewer
+SYN-24-3,ORDINARY_VERIFIED,rent,HOLD,R162,"Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation",Obtain and reconcile evidence,Tax reviewer
+SYN-25-1,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-25-1,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-25-2,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-25-2,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-25-3,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-25-3,LINE_ID,sales,ESCALATE,POLICY,Line ID missing or duplicate,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-26-1,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-26-2,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-26-3,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-27-1,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-27-2,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-27-3,LINE_DATE,rent,ESCALATE,POLICY,Valid in-period date required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-28-1,CURRENCY,rent,ESCALATE,POLICY,USD only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-28-2,CURRENCY,rent,ESCALATE,POLICY,USD only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-28-3,CURRENCY,rent,ESCALATE,POLICY,USD only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-29-1,YEAR,entity,ESCALATE,POLICY,Only calendar 2025 supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-29-2,YEAR,entity,ESCALATE,POLICY,Only calendar 2025 supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-29-3,YEAR,entity,ESCALATE,POLICY,Only calendar 2025 supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-30-1,AMOUNT,rent,ESCALATE,POLICY,Invalid or missing monetary amount,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-30-1,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-30-2,AMOUNT,rent,ESCALATE,POLICY,Invalid or missing monetary amount,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-30-2,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-30-3,AMOUNT,rent,ESCALATE,POLICY,Invalid or missing monetary amount,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-30-3,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-31-1,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-31-2,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-31-3,BOOK_TIE,entity,HOLD,POLICY,Income less expenses must equal declared after-tax book income,Obtain and reconcile evidence,Tax reviewer
+SYN-32-1,BALANCE,entity,HOLD,POLICY,Assets must equal liabilities plus equity,Obtain and reconcile evidence,Tax reviewer
+SYN-32-2,BALANCE,entity,HOLD,POLICY,Assets must equal liabilities plus equity,Obtain and reconcile evidence,Tax reviewer
+SYN-32-3,BALANCE,entity,HOLD,POLICY,Assets must equal liabilities plus equity,Obtain and reconcile evidence,Tax reviewer
+SYN-33-1,M3,entity,ESCALATE,RM3,M-3 threshold reached; out of scope,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-33-2,M3,entity,ESCALATE,RM3,M-3 threshold reached; out of scope,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-33-3,M3,entity,ESCALATE,RM3,M-3 threshold reached; out of scope,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-34-1,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-34-2,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-34-3,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-35-1,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-35-2,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-35-3,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-36-1,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-36-2,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-36-3,UNSUPPORTED_CATEGORY,extra2,ESCALATE,R1120,Unsupported or inconsistent line category; obtain professional treatment,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-37-1,SPECIAL_NOL,entity,ESCALATE,R172,Unsupported special issue: nol,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-37-2,SPECIAL_NOL,entity,ESCALATE,R172,Unsupported special issue: nol,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-37-3,SPECIAL_NOL,entity,ESCALATE,R172,Unsupported special issue: nol,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-38-1,POTENTIAL_NOL,entity,ESCALATE,R172,Negative pre-NOL income; section 172 analysis required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-38-2,POTENTIAL_NOL,entity,ESCALATE,R172,Negative pre-NOL income; section 172 analysis required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-38-3,POTENTIAL_NOL,entity,ESCALATE,R172,Negative pre-NOL income; section 172 analysis required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-1,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-1,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-2,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-2,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-3,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-39-3,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-1,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-1,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-2,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-2,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-3,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-40-3,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-1,ASSET_DATE,A1,ESCALATE,R168,Only 2025 acquisition and Q1–Q3 placement supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-1,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-2,ASSET_DATE,A1,ESCALATE,R168,Only 2025 acquisition and Q1–Q3 placement supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-2,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-3,ASSET_DATE,A1,ESCALATE,R168,Only 2025 acquisition and Q1–Q3 placement supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-41-3,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-1,ASSET_CLASS,A1,ESCALATE,R168,Only independently classified 5/7-year GDS equipment supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-1,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-2,ASSET_CLASS,A1,ESCALATE,R168,Only independently classified 5/7-year GDS equipment supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-2,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-3,ASSET_CLASS,A1,ESCALATE,R168,Only independently classified 5/7-year GDS equipment supported,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-42-3,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-1,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-1,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-2,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-2,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-3,ASSET_ELECTION,A1,ESCALATE,R168,"Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation",Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-43-3,DEPR_TIE,extra2,ESCALATE,R168,Book depreciation must match supported asset schedule,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-44-1,PAYMENT_EVIDENCE,entity,HOLD,POLICY,Estimated payment evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-44-2,PAYMENT_EVIDENCE,entity,HOLD,POLICY,Estimated payment evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-44-3,PAYMENT_EVIDENCE,entity,HOLD,POLICY,Estimated payment evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-46-1,SPECIAL_CREDITS,entity,ESCALATE,R1120,Unsupported special issue: credits,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-46-1,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-46-2,SPECIAL_CREDITS,entity,ESCALATE,R1120,Unsupported special issue: credits,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-46-2,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-46-3,SPECIAL_CREDITS,entity,ESCALATE,R1120,Unsupported special issue: credits,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-46-3,EVIDENCE,rent,HOLD,POLICY,Supporting evidence required,Obtain and reconcile evidence,Tax reviewer
+SYN-47-1,ENTITY,entity,ESCALATE,POLICY,Domestic C corporations only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-47-2,ENTITY,entity,ESCALATE,POLICY,Domestic C corporations only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-47-3,ENTITY,entity,ESCALATE,POLICY,Domestic C corporations only,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-48-1,SCOPE_ATTESTATION,entity,HOLD,POLICY,Reviewer must attest all special issues were screened,Obtain and reconcile evidence,Tax reviewer
+SYN-48-2,SCOPE_ATTESTATION,entity,HOLD,POLICY,Reviewer must attest all special issues were screened,Obtain and reconcile evidence,Tax reviewer
+SYN-48-3,SCOPE_ATTESTATION,entity,HOLD,POLICY,Reviewer must attest all special issues were screened,Obtain and reconcile evidence,Tax reviewer
+SYN-49-1,SYNTHETIC,entity,ESCALATE,POLICY,Only synthetic inputs permitted,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-49-2,SYNTHETIC,entity,ESCALATE,POLICY,Only synthetic inputs permitted,Refer to qualified corporate tax professional; do not finalize,Tax reviewer
+SYN-49-3,SYNTHETIC,entity,ESCALATE,POLICY,Only synthetic inputs permitted,Refer to qualified corporate tax professional; do not finalize,Tax reviewer

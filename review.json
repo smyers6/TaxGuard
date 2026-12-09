@@ -1,0 +1,1785 @@
+[
+  {
+    "id": "FIC-DISTRIBUTION",
+    "status": "READY FOR HUMAN REVIEW",
+    "risk": "low",
+    "book_income": "76000.00",
+    "calculated_book_income": "76000.00",
+    "book_tie": true,
+    "permanent": "0.00",
+    "temporary": "0.00",
+    "taxable_income": "76000.00",
+    "regular_tax": "15960.00",
+    "estimated_payments": "10000.00",
+    "balance_due": "5960.00",
+    "findings": [],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "sales",
+        "kind": "income",
+        "category": "income",
+        "book": "100000.00",
+        "tax": "100000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "kind": "expense",
+        "category": "rent",
+        "book": "20000.00",
+        "tax": "20000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "kind": "expense",
+        "category": "advertising",
+        "book": "1500.00",
+        "tax": "1500.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-extra2"
+      },
+      {
+        "id": "extra3",
+        "kind": "expense",
+        "category": "supplies",
+        "book": "2500.00",
+        "tax": "2500.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-extra3"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "sales",
+        "category": "income",
+        "kind": "income",
+        "amount": "100000.00",
+        "book_effect": "100000.00",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "20000.00",
+        "book_effect": "-20000.00",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "category": "advertising",
+        "kind": "expense",
+        "amount": "1500.00",
+        "book_effect": "-1500.00",
+        "evidence": "SYNTHETIC-extra2"
+      },
+      {
+        "id": "extra3",
+        "category": "supplies",
+        "kind": "expense",
+        "amount": "2500.00",
+        "book_effect": "-2500.00",
+        "evidence": "SYNTHETIC-extra3"
+      }
+    ],
+    "assets": [],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  },
+  {
+    "id": "FIC-EQUIPMENT",
+    "status": "READY FOR HUMAN REVIEW",
+    "risk": "low",
+    "book_income": "79000.00",
+    "calculated_book_income": "79000.00",
+    "book_tie": true,
+    "permanent": "0.00",
+    "temporary": "-429.00",
+    "taxable_income": "78571.00",
+    "regular_tax": "16499.91",
+    "estimated_payments": "10000.00",
+    "balance_due": "6499.91",
+    "findings": [],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "ASSET_ID",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Asset identifier must be unique"
+      },
+      {
+        "code": "ASSET_DATE",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Only 2025 acquisition and Q1\u2013Q3 placement supported"
+      },
+      {
+        "code": "ASSET_CLASS",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Only independently classified 5/7-year GDS equipment supported"
+      },
+      {
+        "code": "ASSET_ELECTION",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation"
+      },
+      {
+        "code": "ASSET_EVIDENCE",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Asset acquisition and election evidence required"
+      },
+      {
+        "code": "ASSET_LINK",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Exactly one linked book depreciation line required"
+      },
+      {
+        "code": "ASSET_BASIS",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Positive basis and book depreciation no greater than basis required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "TREATMENT_VERIFIED",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Rule-specific eligibility and exceptions must be reviewed"
+      },
+      {
+        "code": "DEPR_TIE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Book depreciation must match supported asset schedule"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "sales",
+        "kind": "income",
+        "category": "income",
+        "book": "100000.00",
+        "tax": "100000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "kind": "expense",
+        "category": "rent",
+        "book": "20000.00",
+        "tax": "20000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "kind": "expense",
+        "category": "depreciation",
+        "book": "1000.00",
+        "tax": "1429.00",
+        "adjustment": "-429.00",
+        "difference": "temporary",
+        "rule": "R168",
+        "evidence": "SYNTHETIC-extra2"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "sales",
+        "category": "income",
+        "kind": "income",
+        "amount": "100000.00",
+        "book_effect": "100000.00",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "20000.00",
+        "book_effect": "-20000.00",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "category": "depreciation",
+        "kind": "expense",
+        "amount": "1000.00",
+        "book_effect": "-1000.00",
+        "evidence": "SYNTHETIC-extra2"
+      }
+    ],
+    "assets": [
+      {
+        "id": "A1",
+        "cost": "10000.00",
+        "book": "1000.00",
+        "tax": "1429.00",
+        "adjusted_basis": "8571.00",
+        "evidence": "SYNTHETIC-ASSET",
+        "rule": "R168"
+      }
+    ],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  },
+  {
+    "id": "FIC-LOSS",
+    "status": "ESCALATE",
+    "risk": "high",
+    "book_income": "-10000.00",
+    "calculated_book_income": "-10000.00",
+    "book_tie": true,
+    "permanent": "0.00",
+    "temporary": "0.00",
+    "taxable_income": null,
+    "regular_tax": null,
+    "estimated_payments": "10000.00",
+    "balance_due": null,
+    "findings": [
+      {
+        "code": "POTENTIAL_NOL",
+        "message": "Negative pre-NOL income; section 172 analysis required",
+        "level": "ESCALATE",
+        "rule": "R172",
+        "item": "entity",
+        "owner": "Tax reviewer",
+        "action": "Refer to qualified corporate tax professional; do not finalize"
+      }
+    ],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "sales",
+        "kind": "income",
+        "category": "income",
+        "book": "10000.00",
+        "tax": "10000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "kind": "expense",
+        "category": "rent",
+        "book": "20000.00",
+        "tax": "20000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-rent"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "sales",
+        "category": "income",
+        "kind": "income",
+        "amount": "10000.00",
+        "book_effect": "10000.00",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "20000.00",
+        "book_effect": "-20000.00",
+        "evidence": "SYNTHETIC-rent"
+      }
+    ],
+    "assets": [],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  },
+  {
+    "id": "FIC-MIXED",
+    "status": "READY FOR HUMAN REVIEW",
+    "risk": "low",
+    "book_income": "79000.00",
+    "calculated_book_income": "79000.00",
+    "book_tie": true,
+    "permanent": "-100.00",
+    "temporary": "-1000.00",
+    "taxable_income": "77900.00",
+    "regular_tax": "16359.00",
+    "estimated_payments": "10000.00",
+    "balance_due": "6359.00",
+    "findings": [],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "ASSET_ID",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Asset identifier must be unique"
+      },
+      {
+        "code": "ASSET_DATE",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Only 2025 acquisition and Q1\u2013Q3 placement supported"
+      },
+      {
+        "code": "ASSET_CLASS",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Only independently classified 5/7-year GDS equipment supported"
+      },
+      {
+        "code": "ASSET_ELECTION",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Require documented class-wide bonus election out, no section 179, no disposal/listed property, full business use, no prior depreciation"
+      },
+      {
+        "code": "ASSET_EVIDENCE",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Asset acquisition and election evidence required"
+      },
+      {
+        "code": "ASSET_LINK",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Exactly one linked book depreciation line required"
+      },
+      {
+        "code": "ASSET_BASIS",
+        "item": "A1",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Positive basis and book depreciation no greater than basis required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "TREATMENT_VERIFIED",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R274M",
+        "detail": "Rule-specific eligibility and exceptions must be reviewed"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "TREATMENT_VERIFIED",
+        "item": "extra3",
+        "result": "PASS",
+        "rule": "R162F",
+        "detail": "Rule-specific eligibility and exceptions must be reviewed"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra4",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra4",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra4",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra4",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "EXEMPT_VERIFIED",
+        "item": "extra4",
+        "result": "PASS",
+        "rule": "R103",
+        "detail": "Confirmed section 103 treatment and no allocable expense issue required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "TREATMENT_VERIFIED",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Rule-specific eligibility and exceptions must be reviewed"
+      },
+      {
+        "code": "DEPR_TIE",
+        "item": "extra5",
+        "result": "PASS",
+        "rule": "R168",
+        "detail": "Book depreciation must match supported asset schedule"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "sales",
+        "kind": "income",
+        "category": "income",
+        "book": "100000.00",
+        "tax": "100000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "kind": "expense",
+        "category": "rent",
+        "book": "20000.00",
+        "tax": "20000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "kind": "expense",
+        "category": "meals",
+        "book": "200.00",
+        "tax": "100.00",
+        "adjustment": "100.00",
+        "difference": "permanent",
+        "rule": "R274M",
+        "evidence": "SYNTHETIC-extra2"
+      },
+      {
+        "id": "extra3",
+        "kind": "expense",
+        "category": "fine",
+        "book": "300.00",
+        "tax": "0.00",
+        "adjustment": "300.00",
+        "difference": "permanent",
+        "rule": "R162F",
+        "evidence": "SYNTHETIC-extra3"
+      },
+      {
+        "id": "extra4",
+        "kind": "income",
+        "category": "tax_exempt_interest",
+        "book": "500.00",
+        "tax": "0.00",
+        "adjustment": "-500.00",
+        "difference": "permanent",
+        "rule": "R103",
+        "evidence": "SYNTHETIC-extra4"
+      },
+      {
+        "id": "extra5",
+        "kind": "expense",
+        "category": "depreciation",
+        "book": "1000.00",
+        "tax": "2000.00",
+        "adjustment": "-1000.00",
+        "difference": "temporary",
+        "rule": "R168",
+        "evidence": "SYNTHETIC-extra5"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "sales",
+        "category": "income",
+        "kind": "income",
+        "amount": "100000.00",
+        "book_effect": "100000.00",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "20000.00",
+        "book_effect": "-20000.00",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "category": "meals",
+        "kind": "expense",
+        "amount": "200.00",
+        "book_effect": "-200.00",
+        "evidence": "SYNTHETIC-extra2"
+      },
+      {
+        "id": "extra3",
+        "category": "fine",
+        "kind": "expense",
+        "amount": "300.00",
+        "book_effect": "-300.00",
+        "evidence": "SYNTHETIC-extra3"
+      },
+      {
+        "id": "extra4",
+        "category": "tax_exempt_interest",
+        "kind": "income",
+        "amount": "500.00",
+        "book_effect": "500.00",
+        "evidence": "SYNTHETIC-extra4"
+      },
+      {
+        "id": "extra5",
+        "category": "depreciation",
+        "kind": "expense",
+        "amount": "1000.00",
+        "book_effect": "-1000.00",
+        "evidence": "SYNTHETIC-extra5"
+      }
+    ],
+    "assets": [
+      {
+        "id": "A1",
+        "cost": "10000.00",
+        "book": "1000.00",
+        "tax": "2000.00",
+        "adjusted_basis": "8000.00",
+        "evidence": "SYNTHETIC-ASSET",
+        "rule": "R168"
+      }
+    ],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  },
+  {
+    "id": "FIC-SERVICE",
+    "status": "READY FOR HUMAN REVIEW",
+    "risk": "low",
+    "book_income": "70000.00",
+    "calculated_book_income": "70000.00",
+    "book_tie": true,
+    "permanent": "0.00",
+    "temporary": "0.00",
+    "taxable_income": "70000.00",
+    "regular_tax": "14700.00",
+    "estimated_payments": "10000.00",
+    "balance_due": "4700.00",
+    "findings": [],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "sales",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "rent",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "extra2",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "sales",
+        "kind": "income",
+        "category": "income",
+        "book": "100000.00",
+        "tax": "100000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "kind": "expense",
+        "category": "rent",
+        "book": "20000.00",
+        "tax": "20000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "kind": "expense",
+        "category": "wages",
+        "book": "10000.00",
+        "tax": "10000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC-extra2"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "sales",
+        "category": "income",
+        "kind": "income",
+        "amount": "100000.00",
+        "book_effect": "100000.00",
+        "evidence": "SYNTHETIC-sales"
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "20000.00",
+        "book_effect": "-20000.00",
+        "evidence": "SYNTHETIC-rent"
+      },
+      {
+        "id": "extra2",
+        "category": "wages",
+        "kind": "expense",
+        "amount": "10000.00",
+        "book_effect": "-10000.00",
+        "evidence": "SYNTHETIC-extra2"
+      }
+    ],
+    "assets": [],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  }
+]

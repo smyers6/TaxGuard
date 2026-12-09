@@ -1,0 +1,2 @@
+# Environment and dependencies
+Python 3.11+; local verification used Python 3.13. openpyxl 3.1.5 (MIT) and et-xmlfile 2.0.0 (MIT) read XLSX files; XlsxWriter 3.2.9 (BSD-2-Clause) creates local workpapers and fixture transport files. Licenses checked against installed package metadata; source packages are not vendored. Dependency installation requires ordinary package access, but review itself is offline and no AI account or API key is needed for Python. Windows/Linux CI is configured but has not run on GitHub.

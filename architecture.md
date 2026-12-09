@@ -1,0 +1,4 @@
+# Architecture
+Input loaders parse JSON, CSV-wrapped JSON and XLSX-wrapped JSON. A locked 2025 policy and Decimal-based engine check scope, entity, summarized balance sheet, ledger, evidence, assets and supported tax treatments. The engine builds line adjustments, known permanent/temporary totals, findings and status; any unresolved finding withholds taxable income and regular tax. Report code consumes the same structured results for JSON, CSV, Markdown and nine Excel worksheets, using cached Python results for generated reconciliation formulas. The Skill interprets those results but cannot override them. Human reviewer retains all decisions.
+
+AuditGuard AI informed the structure: repository-level Skill, local Python module, explicit rule config, independent expected fixtures, reports, and separate software/Agent tests. No AuditGuard files were modified or reused as tax rules.

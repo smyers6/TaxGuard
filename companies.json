@@ -1,0 +1,374 @@
+[
+  {
+    "id": "FIC-DISTRIBUTION",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "200000.00",
+      "liabilities": "80000.00",
+      "equity": "120000.00"
+    },
+    "book_income": "76000.00",
+    "estimated_payments": "10000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "sales",
+        "category": "income",
+        "amount": "100000.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-sales",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "amount": "20000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-rent",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra2",
+        "category": "advertising",
+        "amount": "1500.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra2",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra3",
+        "category": "supplies",
+        "amount": "2500.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra3",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      }
+    ],
+    "assets": [],
+    "name": "Fictional Distribution Corporation"
+  },
+  {
+    "id": "FIC-EQUIPMENT",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "200000.00",
+      "liabilities": "80000.00",
+      "equity": "120000.00"
+    },
+    "book_income": "79000.00",
+    "estimated_payments": "10000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "sales",
+        "category": "income",
+        "amount": "100000.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-sales",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "amount": "20000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-rent",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra2",
+        "category": "depreciation",
+        "amount": "1000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra2",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true,
+        "asset_id": "A1"
+      }
+    ],
+    "assets": [
+      {
+        "id": "A1",
+        "cost": "10000.00",
+        "book_depreciation": "1000.00",
+        "acquired": "2025-03-01",
+        "placed_in_service": "2025-03-15",
+        "class_years": 7,
+        "class_verified": true,
+        "bonus_election_out_documented": true,
+        "section179": false,
+        "disposed": false,
+        "business_use_percent": 100,
+        "listed_property": false,
+        "prior_depreciation": "0.00",
+        "evidence": "SYNTHETIC-ASSET"
+      }
+    ],
+    "name": "Fictional Equipment Corporation"
+  },
+  {
+    "id": "FIC-LOSS",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "200000.00",
+      "liabilities": "80000.00",
+      "equity": "120000.00"
+    },
+    "book_income": "-10000.00",
+    "estimated_payments": "10000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "sales",
+        "category": "income",
+        "amount": "10000.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-sales",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "amount": "20000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-rent",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      }
+    ],
+    "assets": [],
+    "name": "Fictional Loss Corporation"
+  },
+  {
+    "id": "FIC-MIXED",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "200000.00",
+      "liabilities": "80000.00",
+      "equity": "120000.00"
+    },
+    "book_income": "79000.00",
+    "estimated_payments": "10000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "sales",
+        "category": "income",
+        "amount": "100000.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-sales",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "amount": "20000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-rent",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra2",
+        "category": "meals",
+        "amount": "200.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra2",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra3",
+        "category": "fine",
+        "amount": "300.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra3",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra4",
+        "category": "tax_exempt_interest",
+        "amount": "500.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra4",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra5",
+        "category": "depreciation",
+        "amount": "1000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra5",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true,
+        "asset_id": "A1"
+      }
+    ],
+    "assets": [
+      {
+        "id": "A1",
+        "cost": "10000.00",
+        "book_depreciation": "1000.00",
+        "acquired": "2025-03-01",
+        "placed_in_service": "2025-03-15",
+        "class_years": 5,
+        "class_verified": true,
+        "bonus_election_out_documented": true,
+        "section179": false,
+        "disposed": false,
+        "business_use_percent": 100,
+        "listed_property": false,
+        "prior_depreciation": "0.00",
+        "evidence": "SYNTHETIC-ASSET"
+      }
+    ],
+    "name": "Fictional Mixed Corporation"
+  },
+  {
+    "id": "FIC-SERVICE",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "200000.00",
+      "liabilities": "80000.00",
+      "equity": "120000.00"
+    },
+    "book_income": "70000.00",
+    "estimated_payments": "10000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "sales",
+        "category": "income",
+        "amount": "100000.00",
+        "kind": "income",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-sales",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "rent",
+        "category": "rent",
+        "amount": "20000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-rent",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      },
+      {
+        "id": "extra2",
+        "category": "wages",
+        "amount": "10000.00",
+        "kind": "expense",
+        "date": "2025-06-30",
+        "currency": "USD",
+        "evidence": "SYNTHETIC-extra2",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true
+      }
+    ],
+    "assets": [],
+    "name": "Fictional Service Corporation"
+  }
+]

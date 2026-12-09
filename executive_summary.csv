@@ -1,0 +1,6 @@
+Company,Status,Book income,Known permanent,Known temporary,Preliminary taxable income,Regular tax,Estimated payments,Balance due (negative = overpayment),Exceptions,Reviewer,Policy,Skill
+FIC-DISTRIBUTION,READY FOR HUMAN REVIEW,76000.00,0.00,0.00,76000.00,15960.00,10000.00,5960.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+FIC-EQUIPMENT,READY FOR HUMAN REVIEW,79000.00,0.00,-429.00,78571.00,16499.91,10000.00,6499.91,0,Qualified corporate tax reviewer,2025.1,1.0.0
+FIC-LOSS,ESCALATE,-10000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+FIC-MIXED,READY FOR HUMAN REVIEW,79000.00,-100.00,-1000.00,77900.00,16359.00,10000.00,6359.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+FIC-SERVICE,READY FOR HUMAN REVIEW,70000.00,0.00,0.00,70000.00,14700.00,10000.00,4700.00,0,Qualified corporate tax reviewer,2025.1,1.0.0

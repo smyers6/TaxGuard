@@ -1,0 +1,128 @@
+[
+  {
+    "id": "R61",
+    "authority": "IRC \u00a761",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Taxable ordinary business receipts: no adjustment.",
+    "scope": "Only fully reconciled ordinary income; other income types require review.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R162",
+    "authority": "IRC \u00a7162",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Ordinary and necessary current business expenses: no adjustment.",
+    "scope": "Reviewer must confirm current deduction, business purpose and no special limitation; no capitalization, compensation or related-party analysis.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R274M",
+    "authority": "IRC \u00a7274(k), (n)",
+    "year": 2025,
+    "url": "https://www.irs.gov/publications/p463",
+    "treatment": "Deduct 50% of documented qualifying meals.",
+    "scope": "Reviewer confirms business associate, presence, non-lavish meal and no exception; separately stated food at entertainment events. Per-line rounding to cents is a workpaper convention.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R274E",
+    "authority": "IRC \u00a7274(a), (e)",
+    "year": 2025,
+    "url": "https://www.irs.gov/publications/p463",
+    "treatment": "Add back nondeductible entertainment.",
+    "scope": "Only confirmed entertainment with no statutory exception; do not classify food as entertainment without review.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R162F",
+    "authority": "IRC \u00a7162(f)",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Add back confirmed nondeductible governmental fines.",
+    "scope": "Restitution, remediation, compliance and other exceptions are not calculated.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R275",
+    "authority": "IRC \u00a7275(a)(1)",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Add back book federal income tax expense.",
+    "scope": "Domestic federal income tax expense only, not payroll or state taxes.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R103",
+    "authority": "IRC \u00a7103",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Subtract verified exempt interest recorded in book income.",
+    "scope": "Only independently confirmed exempt interest and no allocable expense issue; no bond-specific analysis.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R461",
+    "authority": "IRC \u00a7461(h)",
+    "year": 2025,
+    "url": "https://www.irs.gov/publications/p334",
+    "treatment": "Add back an expense not deductible this year due to economic performance.",
+    "scope": "Human confirms it is deductible in a later period and no recurring-item or other exception; no automatic reversal or timing determination.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R168",
+    "authority": "IRC \u00a7168; \u00a7179",
+    "year": 2025,
+    "url": "https://www.irs.gov/publications/p946",
+    "treatment": "First-year GDS half-year table A-1: 5-year 20%; 7-year 14.29%.",
+    "scope": "Only 2025 acquired and Q1\u2013Q3 placed-in-service assets, verified basis/class, 100% business use, documented class-wide bonus election out, no \u00a7179, disposal or listed property. 2025 bonus and \u00a7179 rules not calculated; escalate.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R11",
+    "authority": "IRC \u00a711(b)",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Regular corporate income tax = positive supported taxable income \u00d7 21%.",
+    "scope": "No credits, CAMT, BEAT, other taxes, NOLs or special deductions; balance is regular tax minus documented estimated payments only.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R172",
+    "authority": "IRC \u00a7172",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Potential losses/carryforwards: escalate; no NOL utilization calculated.",
+    "scope": "Obtain vintage, balances, limitation and ownership-change review. No computed carryforward or refund.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "RM3",
+    "authority": "Schedule M-3 instructions",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120sm3",
+    "treatment": "End-of-year assets at least $10 million: outside this prototype.",
+    "scope": "No consolidated groups; M-1-style reconciliation is not a filed schedule, including for corporations exempt from filing it.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "R1120",
+    "authority": "2025 Form 1120 instructions",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Screen unsupported taxes, deductions and entity issues.",
+    "scope": "Human verifies all facts and applicability. Interest, charity, capital expenses, research, inventory, related parties and unsupported positions are escalated.",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "POLICY",
+    "authority": "Synthetic project policy",
+    "year": 2025,
+    "url": "https://www.irs.gov/instructions/i1120",
+    "treatment": "Require evidence, unique IDs, reconciled records, local synthetic data and human approval.",
+    "scope": "Fictional control requirements, not statutory thresholds; source provides context only.",
+    "verified": "2026-12-07"
+  }
+]

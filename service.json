@@ -1,0 +1,60 @@
+{
+  "id": "FIC-SERVICE",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "domestic_c_corp",
+  "period_start": "2025-01-01",
+  "period_end": "2025-12-31",
+  "method": "accrual",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "balance_sheet": {
+    "assets": "200000.00",
+    "liabilities": "80000.00",
+    "equity": "120000.00"
+  },
+  "book_income": "70000.00",
+  "estimated_payments": "10000.00",
+  "payments_documented": true,
+  "books_reconciled": true,
+  "items": [
+    {
+      "id": "sales",
+      "category": "income",
+      "amount": "100000.00",
+      "kind": "income",
+      "date": "2025-06-30",
+      "currency": "USD",
+      "evidence": "SYNTHETIC-sales",
+      "documented": true,
+      "business_purpose": true,
+      "treatment_verified": true
+    },
+    {
+      "id": "rent",
+      "category": "rent",
+      "amount": "20000.00",
+      "kind": "expense",
+      "date": "2025-06-30",
+      "currency": "USD",
+      "evidence": "SYNTHETIC-rent",
+      "documented": true,
+      "business_purpose": true,
+      "treatment_verified": true
+    },
+    {
+      "id": "extra2",
+      "category": "wages",
+      "amount": "10000.00",
+      "kind": "expense",
+      "date": "2025-06-30",
+      "currency": "USD",
+      "evidence": "SYNTHETIC-extra2",
+      "documented": true,
+      "business_purpose": true,
+      "treatment_verified": true
+    }
+  ],
+  "assets": [],
+  "name": "Fictional Service Corporation"
+}

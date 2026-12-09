@@ -1,0 +1,19 @@
+Company,Line ID,Kind,Category,Book amount,Supported tax amount,Adjustment,Difference,Rule,Evidence
+FIC-DISTRIBUTION,sales,income,income,100000.00,100000.00,0.00,none,R61,SYNTHETIC-sales
+FIC-DISTRIBUTION,rent,expense,rent,20000.00,20000.00,-0.00,none,R162,SYNTHETIC-rent
+FIC-DISTRIBUTION,extra2,expense,advertising,1500.00,1500.00,-0.00,none,R162,SYNTHETIC-extra2
+FIC-DISTRIBUTION,extra3,expense,supplies,2500.00,2500.00,-0.00,none,R162,SYNTHETIC-extra3
+FIC-EQUIPMENT,sales,income,income,100000.00,100000.00,0.00,none,R61,SYNTHETIC-sales
+FIC-EQUIPMENT,rent,expense,rent,20000.00,20000.00,-0.00,none,R162,SYNTHETIC-rent
+FIC-EQUIPMENT,extra2,expense,depreciation,1000.00,1429.00,-429.00,temporary,R168,SYNTHETIC-extra2
+FIC-LOSS,sales,income,income,10000.00,10000.00,0.00,none,R61,SYNTHETIC-sales
+FIC-LOSS,rent,expense,rent,20000.00,20000.00,-0.00,none,R162,SYNTHETIC-rent
+FIC-MIXED,sales,income,income,100000.00,100000.00,0.00,none,R61,SYNTHETIC-sales
+FIC-MIXED,rent,expense,rent,20000.00,20000.00,-0.00,none,R162,SYNTHETIC-rent
+FIC-MIXED,extra2,expense,meals,200.00,100.00,100.00,permanent,R274M,SYNTHETIC-extra2
+FIC-MIXED,extra3,expense,fine,300.00,0.00,300.00,permanent,R162F,SYNTHETIC-extra3
+FIC-MIXED,extra4,income,tax_exempt_interest,500.00,0.00,-500.00,permanent,R103,SYNTHETIC-extra4
+FIC-MIXED,extra5,expense,depreciation,1000.00,2000.00,-1000.00,temporary,R168,SYNTHETIC-extra5
+FIC-SERVICE,sales,income,income,100000.00,100000.00,0.00,none,R61,SYNTHETIC-sales
+FIC-SERVICE,rent,expense,rent,20000.00,20000.00,-0.00,none,R162,SYNTHETIC-rent
+FIC-SERVICE,extra2,expense,wages,10000.00,10000.00,-0.00,none,R162,SYNTHETIC-extra2

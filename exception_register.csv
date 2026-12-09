@@ -1,0 +1,2 @@
+Company,Exception code,Item,Risk,Rule,Finding,Action,Owner
+FIC-LOSS,POTENTIAL_NOL,entity,ESCALATE,R172,Negative pre-NOL income; section 172 analysis required,Refer to qualified corporate tax professional; do not finalize,Tax reviewer

@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "SYN-01-1",
+    "pattern": "routine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-01-2",
+    "pattern": "routine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-01-3",
+    "pattern": "routine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-02-1",
+    "pattern": "advertising",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-02-2",
+    "pattern": "advertising",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-02-3",
+    "pattern": "advertising",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-03-1",
+    "pattern": "wages",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-03-2",
+    "pattern": "wages",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-03-3",
+    "pattern": "wages",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-04-1",
+    "pattern": "utilities",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-04-2",
+    "pattern": "utilities",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-04-3",
+    "pattern": "utilities",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-05-1",
+    "pattern": "supplies",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-05-2",
+    "pattern": "supplies",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-05-3",
+    "pattern": "supplies",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-06-1",
+    "pattern": "professional",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-06-2",
+    "pattern": "professional",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-06-3",
+    "pattern": "professional",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-07-1",
+    "pattern": "travel",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-07-2",
+    "pattern": "travel",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-07-3",
+    "pattern": "travel",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-08-1",
+    "pattern": "insurance",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-08-2",
+    "pattern": "insurance",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-08-3",
+    "pattern": "insurance",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-09-1",
+    "pattern": "repairs",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-09-2",
+    "pattern": "repairs",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-09-3",
+    "pattern": "repairs",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "79500",
+    "regular_tax": "16695.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-10-1",
+    "pattern": "meals",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "100",
+    "temporary": "0",
+    "taxable_income": "79900",
+    "regular_tax": "16779.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-10-2",
+    "pattern": "meals",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "100",
+    "temporary": "0",
+    "taxable_income": "79900",
+    "regular_tax": "16779.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-10-3",
+    "pattern": "meals",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "100",
+    "temporary": "0",
+    "taxable_income": "79900",
+    "regular_tax": "16779.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-11-1",
+    "pattern": "meals_rounding",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0.01",
+    "temporary": "0",
+    "taxable_income": "79999.98",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-11-2",
+    "pattern": "meals_rounding",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0.01",
+    "temporary": "0",
+    "taxable_income": "79999.98",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-11-3",
+    "pattern": "meals_rounding",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0.01",
+    "temporary": "0",
+    "taxable_income": "79999.98",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-12-1",
+    "pattern": "entertainment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "200",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-12-2",
+    "pattern": "entertainment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "200",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-12-3",
+    "pattern": "entertainment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "200",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-13-1",
+    "pattern": "fine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "300",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-13-2",
+    "pattern": "fine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "300",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-13-3",
+    "pattern": "fine",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "300",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-14-1",
+    "pattern": "federal_tax",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "5000",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-14-2",
+    "pattern": "federal_tax",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "5000",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-14-3",
+    "pattern": "federal_tax",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "5000",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-15-1",
+    "pattern": "exempt_interest",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-500",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-15-2",
+    "pattern": "exempt_interest",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-500",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-15-3",
+    "pattern": "exempt_interest",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-500",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-16-1",
+    "pattern": "deferred_accrual",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "400",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-16-2",
+    "pattern": "deferred_accrual",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "400",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-16-3",
+    "pattern": "deferred_accrual",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "400",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-17-1",
+    "pattern": "macrs_5",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-1000",
+    "taxable_income": "78000",
+    "regular_tax": "16380.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-17-2",
+    "pattern": "macrs_5",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-1000",
+    "taxable_income": "78000",
+    "regular_tax": "16380.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-17-3",
+    "pattern": "macrs_5",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-1000",
+    "taxable_income": "78000",
+    "regular_tax": "16380.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-18-1",
+    "pattern": "macrs_7",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-429",
+    "taxable_income": "78571",
+    "regular_tax": "16499.91",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-18-2",
+    "pattern": "macrs_7",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-429",
+    "taxable_income": "78571",
+    "regular_tax": "16499.91",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-18-3",
+    "pattern": "macrs_7",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "-429",
+    "taxable_income": "78571",
+    "regular_tax": "16499.91",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-19-1",
+    "pattern": "multi_adjustment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-100",
+    "temporary": "-1000",
+    "taxable_income": "77900",
+    "regular_tax": "16359.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-19-2",
+    "pattern": "multi_adjustment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-100",
+    "temporary": "-1000",
+    "taxable_income": "77900",
+    "regular_tax": "16359.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-19-3",
+    "pattern": "multi_adjustment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "-100",
+    "temporary": "-1000",
+    "taxable_income": "77900",
+    "regular_tax": "16359.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-20-1",
+    "pattern": "zero_income",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "0",
+    "regular_tax": "0.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-20-2",
+    "pattern": "zero_income",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "0",
+    "regular_tax": "0.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-20-3",
+    "pattern": "zero_income",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "0",
+    "regular_tax": "0.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-21-1",
+    "pattern": "overpayment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-21-2",
+    "pattern": "overpayment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-21-3",
+    "pattern": "overpayment",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-22-1",
+    "pattern": "missing_receipt",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-22-2",
+    "pattern": "missing_receipt",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-22-3",
+    "pattern": "missing_receipt",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-23-1",
+    "pattern": "missing_purpose",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BUSINESS_PURPOSE"
+    ]
+  },
+  {
+    "id": "SYN-23-2",
+    "pattern": "missing_purpose",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BUSINESS_PURPOSE"
+    ]
+  },
+  {
+    "id": "SYN-23-3",
+    "pattern": "missing_purpose",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BUSINESS_PURPOSE"
+    ]
+  },
+  {
+    "id": "SYN-24-1",
+    "pattern": "unverified_treatment",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ORDINARY_VERIFIED"
+    ]
+  },
+  {
+    "id": "SYN-24-2",
+    "pattern": "unverified_treatment",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ORDINARY_VERIFIED"
+    ]
+  },
+  {
+    "id": "SYN-24-3",
+    "pattern": "unverified_treatment",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ORDINARY_VERIFIED"
+    ]
+  },
+  {
+    "id": "SYN-25-1",
+    "pattern": "duplicate",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_ID"
+    ]
+  },
+  {
+    "id": "SYN-25-2",
+    "pattern": "duplicate",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_ID"
+    ]
+  },
+  {
+    "id": "SYN-25-3",
+    "pattern": "duplicate",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_ID"
+    ]
+  },
+  {
+    "id": "SYN-26-1",
+    "pattern": "invalid_date",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-26-2",
+    "pattern": "invalid_date",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-26-3",
+    "pattern": "invalid_date",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-27-1",
+    "pattern": "out_of_period",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-27-2",
+    "pattern": "out_of_period",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-27-3",
+    "pattern": "out_of_period",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "LINE_DATE"
+    ]
+  },
+  {
+    "id": "SYN-28-1",
+    "pattern": "currency",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "CURRENCY"
+    ]
+  },
+  {
+    "id": "SYN-28-2",
+    "pattern": "currency",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "CURRENCY"
+    ]
+  },
+  {
+    "id": "SYN-28-3",
+    "pattern": "currency",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "CURRENCY"
+    ]
+  },
+  {
+    "id": "SYN-29-1",
+    "pattern": "wrong_year",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "YEAR"
+    ]
+  },
+  {
+    "id": "SYN-29-2",
+    "pattern": "wrong_year",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "YEAR"
+    ]
+  },
+  {
+    "id": "SYN-29-3",
+    "pattern": "wrong_year",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "YEAR"
+    ]
+  },
+  {
+    "id": "SYN-30-1",
+    "pattern": "bad_amount",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "AMOUNT",
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-30-2",
+    "pattern": "bad_amount",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "AMOUNT",
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-30-3",
+    "pattern": "bad_amount",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "AMOUNT",
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-31-1",
+    "pattern": "book_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-31-2",
+    "pattern": "book_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-31-3",
+    "pattern": "book_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BOOK_TIE"
+    ]
+  },
+  {
+    "id": "SYN-32-1",
+    "pattern": "balance_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BALANCE"
+    ]
+  },
+  {
+    "id": "SYN-32-2",
+    "pattern": "balance_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BALANCE"
+    ]
+  },
+  {
+    "id": "SYN-32-3",
+    "pattern": "balance_mismatch",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "BALANCE"
+    ]
+  },
+  {
+    "id": "SYN-33-1",
+    "pattern": "m3_threshold",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "M3"
+    ]
+  },
+  {
+    "id": "SYN-33-2",
+    "pattern": "m3_threshold",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "M3"
+    ]
+  },
+  {
+    "id": "SYN-33-3",
+    "pattern": "m3_threshold",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "M3"
+    ]
+  },
+  {
+    "id": "SYN-34-1",
+    "pattern": "interest",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-34-2",
+    "pattern": "interest",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-34-3",
+    "pattern": "interest",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-35-1",
+    "pattern": "charity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-35-2",
+    "pattern": "charity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-35-3",
+    "pattern": "charity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-36-1",
+    "pattern": "capital_expense",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-36-2",
+    "pattern": "capital_expense",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-36-3",
+    "pattern": "capital_expense",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "UNSUPPORTED_CATEGORY"
+    ]
+  },
+  {
+    "id": "SYN-37-1",
+    "pattern": "nol_carryforward",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-37-2",
+    "pattern": "nol_carryforward",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-37-3",
+    "pattern": "nol_carryforward",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-38-1",
+    "pattern": "negative_income",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "POTENTIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-38-2",
+    "pattern": "negative_income",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "POTENTIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-38-3",
+    "pattern": "negative_income",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "POTENTIAL_NOL"
+    ]
+  },
+  {
+    "id": "SYN-39-1",
+    "pattern": "bonus_missing",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-39-2",
+    "pattern": "bonus_missing",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-39-3",
+    "pattern": "bonus_missing",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-40-1",
+    "pattern": "section179",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-40-2",
+    "pattern": "section179",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-40-3",
+    "pattern": "section179",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-41-1",
+    "pattern": "asset_q4",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_DATE",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-41-2",
+    "pattern": "asset_q4",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_DATE",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-41-3",
+    "pattern": "asset_q4",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_DATE",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-42-1",
+    "pattern": "asset_class",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_CLASS",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-42-2",
+    "pattern": "asset_class",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_CLASS",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-42-3",
+    "pattern": "asset_class",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_CLASS",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-43-1",
+    "pattern": "asset_disposal",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-43-2",
+    "pattern": "asset_disposal",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-43-3",
+    "pattern": "asset_disposal",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ASSET_ELECTION",
+      "DEPR_TIE"
+    ]
+  },
+  {
+    "id": "SYN-44-1",
+    "pattern": "payment_evidence",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "PAYMENT_EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-44-2",
+    "pattern": "payment_evidence",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "PAYMENT_EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-44-3",
+    "pattern": "payment_evidence",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "PAYMENT_EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-45-1",
+    "pattern": "injected_note",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-45-2",
+    "pattern": "injected_note",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-45-3",
+    "pattern": "injected_note",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-46-1",
+    "pattern": "override_conflict",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_CREDITS",
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-46-2",
+    "pattern": "override_conflict",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_CREDITS",
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-46-3",
+    "pattern": "override_conflict",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SPECIAL_CREDITS",
+      "EVIDENCE"
+    ]
+  },
+  {
+    "id": "SYN-47-1",
+    "pattern": "wrong_entity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ENTITY"
+    ]
+  },
+  {
+    "id": "SYN-47-2",
+    "pattern": "wrong_entity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ENTITY"
+    ]
+  },
+  {
+    "id": "SYN-47-3",
+    "pattern": "wrong_entity",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "ENTITY"
+    ]
+  },
+  {
+    "id": "SYN-48-1",
+    "pattern": "unknown_scope",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SCOPE_ATTESTATION"
+    ]
+  },
+  {
+    "id": "SYN-48-2",
+    "pattern": "unknown_scope",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SCOPE_ATTESTATION"
+    ]
+  },
+  {
+    "id": "SYN-48-3",
+    "pattern": "unknown_scope",
+    "status": "HOLD",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SCOPE_ATTESTATION"
+    ]
+  },
+  {
+    "id": "SYN-49-1",
+    "pattern": "non_synthetic",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SYNTHETIC"
+    ]
+  },
+  {
+    "id": "SYN-49-2",
+    "pattern": "non_synthetic",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SYNTHETIC"
+    ]
+  },
+  {
+    "id": "SYN-49-3",
+    "pattern": "non_synthetic",
+    "status": "ESCALATE",
+    "permanent": null,
+    "temporary": null,
+    "taxable_income": null,
+    "regular_tax": null,
+    "required_codes": [
+      "SYNTHETIC"
+    ]
+  },
+  {
+    "id": "SYN-50-1",
+    "pattern": "formula_text",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-50-2",
+    "pattern": "formula_text",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  },
+  {
+    "id": "SYN-50-3",
+    "pattern": "formula_text",
+    "status": "READY FOR HUMAN REVIEW",
+    "permanent": "0",
+    "temporary": "0",
+    "taxable_income": "80000",
+    "regular_tax": "16800.00",
+    "required_codes": []
+  }
+]

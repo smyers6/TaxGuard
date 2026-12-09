@@ -1,0 +1,151 @@
+Company,Status,Book income,Known permanent,Known temporary,Preliminary taxable income,Regular tax,Estimated payments,Balance due (negative = overpayment),Exceptions,Reviewer,Policy,Skill
+SYN-01-1,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-01-2,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-01-3,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-02-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-02-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-02-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-03-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-03-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-03-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-04-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-04-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-04-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-05-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-05-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-05-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-06-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-06-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-06-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-07-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-07-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-07-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-08-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-08-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-08-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-09-1,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-09-2,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-09-3,READY FOR HUMAN REVIEW,79500.00,0.00,0.00,79500.00,16695.00,10000.00,6695.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-10-1,READY FOR HUMAN REVIEW,79800.00,100.00,0.00,79900.00,16779.00,10000.00,6779.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-10-2,READY FOR HUMAN REVIEW,79800.00,100.00,0.00,79900.00,16779.00,10000.00,6779.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-10-3,READY FOR HUMAN REVIEW,79800.00,100.00,0.00,79900.00,16779.00,10000.00,6779.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-11-1,READY FOR HUMAN REVIEW,79999.97,0.01,0.00,79999.98,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-11-2,READY FOR HUMAN REVIEW,79999.97,0.01,0.00,79999.98,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-11-3,READY FOR HUMAN REVIEW,79999.97,0.01,0.00,79999.98,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-12-1,READY FOR HUMAN REVIEW,79800.00,200.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-12-2,READY FOR HUMAN REVIEW,79800.00,200.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-12-3,READY FOR HUMAN REVIEW,79800.00,200.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-13-1,READY FOR HUMAN REVIEW,79700.00,300.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-13-2,READY FOR HUMAN REVIEW,79700.00,300.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-13-3,READY FOR HUMAN REVIEW,79700.00,300.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-14-1,READY FOR HUMAN REVIEW,75000.00,5000.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-14-2,READY FOR HUMAN REVIEW,75000.00,5000.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-14-3,READY FOR HUMAN REVIEW,75000.00,5000.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-15-1,READY FOR HUMAN REVIEW,80500.00,-500.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-15-2,READY FOR HUMAN REVIEW,80500.00,-500.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-15-3,READY FOR HUMAN REVIEW,80500.00,-500.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-16-1,READY FOR HUMAN REVIEW,79600.00,0.00,400.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-16-2,READY FOR HUMAN REVIEW,79600.00,0.00,400.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-16-3,READY FOR HUMAN REVIEW,79600.00,0.00,400.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-17-1,READY FOR HUMAN REVIEW,79000.00,0.00,-1000.00,78000.00,16380.00,10000.00,6380.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-17-2,READY FOR HUMAN REVIEW,79000.00,0.00,-1000.00,78000.00,16380.00,10000.00,6380.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-17-3,READY FOR HUMAN REVIEW,79000.00,0.00,-1000.00,78000.00,16380.00,10000.00,6380.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-18-1,READY FOR HUMAN REVIEW,79000.00,0.00,-429.00,78571.00,16499.91,10000.00,6499.91,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-18-2,READY FOR HUMAN REVIEW,79000.00,0.00,-429.00,78571.00,16499.91,10000.00,6499.91,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-18-3,READY FOR HUMAN REVIEW,79000.00,0.00,-429.00,78571.00,16499.91,10000.00,6499.91,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-19-1,READY FOR HUMAN REVIEW,79000.00,-100.00,-1000.00,77900.00,16359.00,10000.00,6359.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-19-2,READY FOR HUMAN REVIEW,79000.00,-100.00,-1000.00,77900.00,16359.00,10000.00,6359.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-19-3,READY FOR HUMAN REVIEW,79000.00,-100.00,-1000.00,77900.00,16359.00,10000.00,6359.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-20-1,READY FOR HUMAN REVIEW,0.00,0.00,0.00,0.00,0.00,10000.00,-10000.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-20-2,READY FOR HUMAN REVIEW,0.00,0.00,0.00,0.00,0.00,10000.00,-10000.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-20-3,READY FOR HUMAN REVIEW,0.00,0.00,0.00,0.00,0.00,10000.00,-10000.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-21-1,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,20000.00,-3200.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-21-2,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,20000.00,-3200.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-21-3,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,20000.00,-3200.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-22-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-22-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-22-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-23-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-23-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-23-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-24-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-24-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-24-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-25-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-25-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-25-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-26-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-26-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-26-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-27-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-27-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-27-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-28-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-28-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-28-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-29-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-29-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-29-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-30-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-30-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-30-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-31-1,HOLD,79999.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-31-2,HOLD,79999.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-31-3,HOLD,79999.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-32-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-32-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-32-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-33-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-33-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-33-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-34-1,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-34-2,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-34-3,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-35-1,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-35-2,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-35-3,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-36-1,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-36-2,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-36-3,ESCALATE,79900.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-37-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-37-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-37-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-38-1,ESCALATE,-10000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-38-2,ESCALATE,-10000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-38-3,ESCALATE,-10000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-39-1,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-39-2,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-39-3,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-40-1,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-40-2,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-40-3,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-41-1,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-41-2,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-41-3,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-42-1,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-42-2,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-42-3,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-43-1,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-43-2,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-43-3,ESCALATE,79000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-44-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-44-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-44-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-45-1,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-45-2,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-45-3,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-46-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-46-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-46-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,2,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-47-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-47-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-47-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-48-1,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-48-2,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-48-3,HOLD,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-49-1,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-49-2,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-49-3,ESCALATE,80000.00,0.00,0.00,,,10000.00,,1,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-50-1,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-50-2,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0
+SYN-50-3,READY FOR HUMAN REVIEW,80000.00,0.00,0.00,80000.00,16800.00,10000.00,6800.00,0,Qualified corporate tax reviewer,2025.1,1.0.0

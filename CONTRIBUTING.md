@@ -1,0 +1,2 @@
+# Contributing
+Use synthetic data only. For tax changes, identify the tax year, authoritative sources, exact scope and exceptions; add independent expected test cases before changing logic. Run `python -m unittest discover -v` and `python -m evals.software_eval`. Update limitations and rule register. Do not add automatic filing, payments, real-data integrations or unsupported claims. Keep Python tests and live Agent evaluation evidence separate.
