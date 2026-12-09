@@ -1,7 +1,0 @@
-# GitHub upload instructions
-1. Extract the repository ZIP. Open the folder containing README.md, including `.agents` and `.github`.
-2. Review the synthetic data, test logs, limitations and included [MIT license](../LICENSE). Confirm your rights to distribute the material and the project-level copyright attribution before publishing.
-3. Create a private repository at https://github.com/new named `TaxGuard-AI`. Do not initialize another README or license. Suggested description: Synthetic corporate tax reconciliation and deduction review with Python, reusable Agent Skill, and Excel workpapers.
-4. On the empty repository page choose uploading an existing file. Drag the extracted contents (not the ZIP) into the uploader. Commit with `Initial TaxGuard AI prototype`. Verify `.agents/skills/taxguard/SKILL.md` and `.github/workflows/tests.yml` are present. If the browser cannot upload the workflow or dot folders, use Git from the repository root instead (`git init`, `git add .`, `git commit -m "Initial TaxGuard AI prototype"`, `git branch -M main`, `git remote add origin https://github.com/YOUR-USERNAME/TaxGuard-AI.git`, `git push -u origin main`).
-5. Check the Actions tab for the real hosted test result; no hosted run has been observed in this build. Run the Agent evaluation plan locally. When satisfied, change visibility in Settings > Danger Zone if you choose to publish publicly.
-6. Optional repository topics: accounting, corporate-tax, book-to-tax, python, agent-skills, excel, tax-compliance.
