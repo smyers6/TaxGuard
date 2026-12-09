@@ -1,0 +1,15 @@
+{
+  "id": "FIC-ENG-20",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [],
+  "expected_documents": [
+    "W-2"
+  ]
+}

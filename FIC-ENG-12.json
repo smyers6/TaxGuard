@@ -1,0 +1,31 @@
+{
+  "id": "FIC-ENG-12",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-1",
+      "type": "1099-NEC",
+      "year": 2025,
+      "receipts": "50000"
+    },
+    {
+      "id": "DOC-2",
+      "type": "expense-summary",
+      "year": 2025,
+      "expenses": "10000",
+      "deductibility_confirmed": true
+    }
+  ],
+  "expected_documents": [
+    "1099-NEC",
+    "expense-summary"
+  ],
+  "schedule_c_confirmed": true
+}

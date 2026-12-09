@@ -18,3 +18,6 @@ secrets/
 .pytest_cache/
 .coverage
 htmlcov/
+private/
+client_data/
+returns/

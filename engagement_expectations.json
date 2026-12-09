@@ -1,0 +1,74 @@
+{
+  "FIC-ENG-01": {
+    "regular_tax_estimate": "5071.50",
+    "taxable_income": "44250",
+    "status": "PARTIAL DRAFT FOR HUMAN REVIEW"
+  },
+  "FIC-ENG-02": {
+    "taxable_income": "98500",
+    "regular_tax_estimate": "11498.00"
+  },
+  "FIC-ENG-03": {
+    "issue": "UNSUPPORTED_DOC"
+  },
+  "FIC-ENG-04": {
+    "issue": "UNSUPPORTED_DOC"
+  },
+  "FIC-ENG-05": {
+    "issue": "UNSUPPORTED_DOC"
+  },
+  "FIC-ENG-08": {
+    "issue": "UNSUPPORTED_DOC"
+  },
+  "FIC-ENG-09": {
+    "issue": "UNSUPPORTED_DOC"
+  },
+  "FIC-ENG-06": {
+    "schedule_c_profit": "40000.00",
+    "se_tax": "5651.82",
+    "issue": "QBI"
+  },
+  "FIC-ENG-07": {
+    "schedule_c_profit": "40000.00",
+    "se_tax": "5651.82",
+    "issue": "QBI"
+  },
+  "FIC-ENG-11": {
+    "schedule_c_profit": "40000.00",
+    "se_tax": "5651.82",
+    "issue": "QBI"
+  },
+  "FIC-ENG-12": {
+    "schedule_c_profit": "40000.00",
+    "se_tax": "5651.82",
+    "issue": "QBI"
+  },
+  "FIC-ENG-10": {
+    "taxable_income": "86250.00",
+    "regular_tax_estimate": "13889.00"
+  },
+  "FIC-ENG-13": {
+    "issue": "ENTITY_SCOPE"
+  },
+  "FIC-ENG-14": {
+    "issue": "ENTITY_SCOPE"
+  },
+  "FIC-ENG-15": {
+    "issue": "ENTITY_SCOPE"
+  },
+  "FIC-ENG-16": {
+    "corporate": true
+  },
+  "FIC-ENG-17": {
+    "corporate": true
+  },
+  "FIC-ENG-19": {
+    "corporate": true
+  },
+  "FIC-ENG-18": {
+    "issue": "SPECIAL"
+  },
+  "FIC-ENG-20": {
+    "issue": "MISSING_DOCUMENT"
+  }
+}

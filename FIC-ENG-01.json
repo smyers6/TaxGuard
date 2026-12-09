@@ -1,0 +1,27 @@
+{
+  "id": "FIC-ENG-01",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "60000",
+      "withholding": "6000",
+      "social_security_wages": "60000"
+    }
+  ],
+  "expected_documents": [
+    "W-2"
+  ],
+  "prior_year": {
+    "wages": "55000"
+  }
+}

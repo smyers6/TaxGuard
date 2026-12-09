@@ -1,8 +1,13 @@
 ---
 name: taxguard
-description: Review synthetic calendar-2025 domestic C-corporation book-to-tax reconciliations using the TaxGuard Python engine; explain supported deductions, tax workpapers and unresolved issues without approving or filing a return.
+description: Prepare synthetic 2025 tax engagement worksheets, organize documents, identify missing information, or review domestic C-corporation book-to-tax reconciliations. Never file or approve returns.
 ---
-# TaxGuard AI v1.0.0
+# TaxGuard AI v2.0.0
+
+## Engagement preparation
+For fictional intake, document classification, missing fields, individual bracket estimates, provisional Schedule C/SE, partial return lines, prior-year comparison, client questions or reviewer handoff, read `docs/preparation-guide.md` and `docs/form-support.md`. Run `python -m taxguard.preparation <synthetic JSON> --out <new local directory>` and explain the actual output. For partnerships, S corporations, state tax, credits, planning, deadlines, complex depreciation and tax research, identify missing facts and verify authorities; do not invent calculations or claim unsupported preparation. Document extraction is structured only. No external actions.
+
+## Legacy corporate workflow
 Use only for fictional U.S. domestic C corporations in the supported 2025 scope. Work from the repository root; this Skill depends on the accompanying Python package, config and docs. Do not install it alone globally.
 
 1. Confirm input is synthetic, local JSON/CSV/XLSX and review `docs/data-dictionary.md`, `docs/tax-rules.md` and `docs/limitations.md`. If scope is unclear, ask for clarification. Never accept real taxpayer data.

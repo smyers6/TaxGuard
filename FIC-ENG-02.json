@@ -1,0 +1,33 @@
+{
+  "id": "FIC-ENG-02",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "joint",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "70000",
+      "withholding": "8000",
+      "social_security_wages": "70000"
+    },
+    {
+      "id": "DOC-2",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "60000",
+      "withholding": "6000",
+      "social_security_wages": "60000"
+    }
+  ],
+  "expected_documents": [
+    "W-2",
+    "W-2"
+  ]
+}

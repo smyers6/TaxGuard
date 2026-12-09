@@ -1,0 +1,21 @@
+{
+  "id": "FIC-ENG-13",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "partnership",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-1",
+      "type": "ownership",
+      "year": 2025
+    }
+  ],
+  "expected_documents": [
+    "ownership"
+  ]
+}

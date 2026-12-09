@@ -4,3 +4,7 @@
 - 150 synthetic records, 50 patterns, five separate simplified company datasets and 15 pending Agent evaluations.
 - Combined-adjustment oracle corrected by independent arithmetic during development. Unsupported issues suppress final calculations.
 - Publication packaging: finalized MIT license with project-level attribution, renewed privacy scan and strengthened ignored secret-file patterns. No change to calculation logic.
+
+## 2.0.0 — educational preparation extension
+- Added structured synthetic intake, document register, partial 1040/1120 line worksheets, bracket estimates, provisional Schedule C/SE calculations, variance checks and reviewer handoff.
+- Preserved original corporate engine and tests. Unsupported tax issues block draft line output.

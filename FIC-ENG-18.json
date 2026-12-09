@@ -1,0 +1,15 @@
+{
+  "id": "FIC-ENG-18",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "domestic_c_corp",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [
+    "multistate"
+  ],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [],
+  "expected_documents": []
+}
