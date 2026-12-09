@@ -1,0 +1,33 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-ENG-18",
+  "year": 2025,
+  "entity": "domestic_c_corp",
+  "status": "REVIEW REQUIRED",
+  "document_register": [],
+  "source_index": [],
+  "required_documents": [],
+  "issues": [
+    {
+      "code": "SPECIAL",
+      "detail": "Professional research required for listed or unspecified special issues"
+    },
+    {
+      "code": "CORP_RECORD",
+      "detail": "Matching synthetic corporate record required"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "Professional research required for listed or unspecified special issues",
+    "Matching synthetic corporate record required"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer"
+}

@@ -1,6 +1,6 @@
 {
   "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
-  "id": "FIC-ENG-03",
+  "id": "FIC-ENG-09",
   "year": 2025,
   "entity": "individual",
   "status": "REVIEW REQUIRED",
@@ -13,7 +13,7 @@
     },
     {
       "id": "DOC-2",
-      "type": "K-1",
+      "type": "1099-B",
       "year": 2025,
       "status": "review pending"
     }
@@ -43,19 +43,19 @@
   ],
   "required_documents": [
     "W-2",
-    "K-1"
+    "1099-B"
   ],
   "issues": [
     {
       "code": "UNSUPPORTED_DOC",
-      "detail": "K-1 requires reviewer interpretation"
+      "detail": "1099-B requires reviewer interpretation"
     }
   ],
   "calculation": {},
   "return_lines": [],
   "prior_comparison": [],
   "client_questions": [
-    "K-1 requires reviewer interpretation"
+    "1099-B requires reviewer interpretation"
   ],
   "limitations": [
     "No filing or approval",

@@ -1,160 +1,62 @@
 {
   "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
-  "id": "FIC-ENG-01",
+  "id": "FIC-ENG-05",
   "year": 2025,
   "entity": "individual",
-  "status": "PARTIAL DRAFT FOR HUMAN REVIEW",
+  "status": "REVIEW REQUIRED",
   "document_register": [
     {
       "id": "DOC-1",
       "type": "W-2",
       "year": 2025,
       "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-2",
+      "type": "1099-R",
+      "year": 2025,
+      "status": "review pending"
     }
   ],
   "source_index": [
     {
       "field": "wages",
-      "amount": "60000.00",
+      "amount": "50000.00",
       "document": "DOC-1",
       "location": "wages",
       "method": "structured input"
     },
     {
       "field": "withholding",
-      "amount": "6000.00",
+      "amount": "4000.00",
       "document": "DOC-1",
       "location": "withholding",
       "method": "structured input"
     },
     {
       "field": "social_security_wages",
-      "amount": "60000.00",
+      "amount": "50000.00",
       "document": "DOC-1",
       "location": "social_security_wages",
       "method": "structured input"
     }
   ],
   "required_documents": [
-    "W-2"
+    "W-2",
+    "1099-R"
   ],
-  "issues": [],
-  "calculation": {
-    "agi": "60000.00",
-    "standard_deduction": "15750",
-    "taxable_income": "44250.00",
-    "regular_tax_estimate": "5071.50",
-    "payments": "6000.00",
-    "estimated_balance": "-928.50"
-  },
-  "return_lines": [
+  "issues": [
     {
-      "form": "1040",
-      "line": "1a",
-      "amount": "60000.00",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "2b",
-      "amount": "0",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "3b",
-      "amount": "0",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "9",
-      "amount": "60000.00",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "11a",
-      "amount": "60000.00",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "11b",
-      "amount": "60000.00",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "12e",
-      "amount": "15750",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
-    },
-    {
-      "form": "1040",
-      "line": "15",
-      "amount": "44250.00",
-      "source": [
-        "DOC-1",
-        "DOC-1",
-        "DOC-1"
-      ],
-      "rule": "IND2025",
-      "status": "pending human review"
+      "code": "UNSUPPORTED_DOC",
+      "detail": "1099-R requires reviewer interpretation"
     }
   ],
-  "prior_comparison": [
-    {
-      "field": "wages",
-      "prior": "55000.00",
-      "current": "60000.00",
-      "change": "5000.00",
-      "percent": "9.09"
-    }
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "1099-R requires reviewer interpretation"
   ],
-  "client_questions": [],
   "limitations": [
     "No filing or approval",
     "Bracket estimate is not IRS tax table; no full individual liability calculation",

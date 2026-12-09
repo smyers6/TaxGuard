@@ -1,0 +1,63 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-ENG-11",
+  "year": 2025,
+  "entity": "individual",
+  "status": "REVIEW REQUIRED",
+  "document_register": [
+    {
+      "id": "DOC-1",
+      "type": "1099-NEC",
+      "year": 2025,
+      "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-2",
+      "type": "expense-summary",
+      "year": 2025,
+      "status": "structured fields extracted"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "receipts",
+      "amount": "50000.00",
+      "document": "DOC-1",
+      "location": "receipts",
+      "method": "structured input"
+    },
+    {
+      "field": "expenses",
+      "amount": "10000.00",
+      "document": "DOC-2",
+      "location": "expenses",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "1099-NEC",
+    "expense-summary"
+  ],
+  "issues": [
+    {
+      "code": "QBI",
+      "detail": "Review QBI, other business deductions and additional taxes before determining total liability"
+    }
+  ],
+  "calculation": {
+    "schedule_c_profit": "40000.00",
+    "se_tax": "5651.82",
+    "half_se_deduction": "2825.91"
+  },
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "Review QBI, other business deductions and additional taxes before determining total liability"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer"
+}

@@ -1,9 +1,9 @@
 {
   "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
-  "id": "FIC-ENG-04",
+  "id": "FIC-ENG-10",
   "year": 2025,
   "entity": "individual",
-  "status": "REVIEW REQUIRED",
+  "status": "PARTIAL DRAFT FOR HUMAN REVIEW",
   "document_register": [
     {
       "id": "DOC-1",
@@ -13,50 +13,229 @@
     },
     {
       "id": "DOC-2",
-      "type": "1098-T",
+      "type": "1099-INT",
       "year": 2025,
-      "status": "review pending"
+      "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-3",
+      "type": "1099-DIV",
+      "year": 2025,
+      "status": "structured fields extracted"
     }
   ],
   "source_index": [
     {
       "field": "wages",
-      "amount": "50000.00",
+      "amount": "100000.00",
       "document": "DOC-1",
       "location": "wages",
       "method": "structured input"
     },
     {
       "field": "withholding",
-      "amount": "4000.00",
+      "amount": "13000.00",
       "document": "DOC-1",
       "location": "withholding",
       "method": "structured input"
     },
     {
       "field": "social_security_wages",
-      "amount": "50000.00",
+      "amount": "100000.00",
       "document": "DOC-1",
       "location": "social_security_wages",
+      "method": "structured input"
+    },
+    {
+      "field": "interest",
+      "amount": "1000.00",
+      "document": "DOC-2",
+      "location": "interest",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "0.00",
+      "document": "DOC-2",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "ordinary_dividends",
+      "amount": "1000.00",
+      "document": "DOC-3",
+      "location": "ordinary_dividends",
+      "method": "structured input"
+    },
+    {
+      "field": "qualified_dividends",
+      "amount": "0.00",
+      "document": "DOC-3",
+      "location": "qualified_dividends",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "0.00",
+      "document": "DOC-3",
+      "location": "withholding",
       "method": "structured input"
     }
   ],
   "required_documents": [
     "W-2",
-    "1098-T"
+    "1099-INT",
+    "1099-DIV"
   ],
-  "issues": [
+  "issues": [],
+  "calculation": {
+    "agi": "102000.00",
+    "standard_deduction": "15750",
+    "taxable_income": "86250.00",
+    "regular_tax_estimate": "13889.00",
+    "payments": "13000.00",
+    "estimated_balance": "889.00"
+  },
+  "return_lines": [
     {
-      "code": "UNSUPPORTED_DOC",
-      "detail": "1098-T requires reviewer interpretation"
+      "form": "1040",
+      "line": "1a",
+      "amount": "100000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "2b",
+      "amount": "1000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "3b",
+      "amount": "1000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "9",
+      "amount": "102000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "11a",
+      "amount": "102000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "11b",
+      "amount": "102000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "12e",
+      "amount": "15750",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "15",
+      "amount": "86250.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-3",
+        "DOC-3",
+        "DOC-3"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
     }
   ],
-  "calculation": {},
-  "return_lines": [],
   "prior_comparison": [],
-  "client_questions": [
-    "1098-T requires reviewer interpretation"
-  ],
+  "client_questions": [],
   "limitations": [
     "No filing or approval",
     "Bracket estimate is not IRS tax table; no full individual liability calculation",

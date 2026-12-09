@@ -1,0 +1,42 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-ENG-14",
+  "year": 2025,
+  "entity": "partnership",
+  "status": "REVIEW REQUIRED",
+  "document_register": [
+    {
+      "id": "DOC-1",
+      "type": "ownership",
+      "year": 2025,
+      "status": "review pending"
+    }
+  ],
+  "source_index": [],
+  "required_documents": [
+    "ownership"
+  ],
+  "issues": [
+    {
+      "code": "UNSUPPORTED_DOC",
+      "detail": "ownership requires reviewer interpretation"
+    },
+    {
+      "code": "ENTITY_SCOPE",
+      "detail": "Entity classification, allocations and return preparation require professional research"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "ownership requires reviewer interpretation",
+    "Entity classification, allocations and return preparation require professional research"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer"
+}
