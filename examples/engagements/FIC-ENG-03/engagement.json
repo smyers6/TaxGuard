@@ -1,0 +1,66 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-ENG-03",
+  "year": 2025,
+  "entity": "individual",
+  "status": "REVIEW REQUIRED",
+  "document_register": [
+    {
+      "id": "DOC-1",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-2",
+      "type": "K-1",
+      "year": 2025,
+      "status": "review pending"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "wages",
+      "amount": "50000.00",
+      "document": "DOC-1",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "4000.00",
+      "document": "DOC-1",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "50000.00",
+      "document": "DOC-1",
+      "location": "social_security_wages",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "W-2",
+    "K-1"
+  ],
+  "issues": [
+    {
+      "code": "UNSUPPORTED_DOC",
+      "detail": "K-1 requires reviewer interpretation"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "K-1 requires reviewer interpretation"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer"
+}

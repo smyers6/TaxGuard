@@ -27,7 +27,7 @@ Corporate tax teams reconcile financial accounting income to taxable income, doc
 | Automated test methods | 69 / 69 passed |
 | Codex evaluation cases | 15 defined; 0 executed |
 
-Three distinct IDs repeat each of 50 independently hand-specified patterns; these are not 150 independent legal scenarios. Expected outcomes are developer-authored, not CPA-validated. Classification and numerical agreement are measured separately; these results are not real-world tax accuracy or evidence of Agent performance. See [metrics](examples/software_metrics.json), [test record](examples/test_results.txt), and [evaluation plan](evals/agent_cases.md).
+Three distinct IDs repeat each of 50 independently hand-specified patterns; these are not 150 independent legal scenarios. Expected outcomes are developer-authored, not CPA-validated. Classification and numerical agreement are measured separately; these results are not real-world tax accuracy or evidence of Agent performance. See [metrics](../examples/software_metrics.json), [test record](../examples/test_results.txt), and [evaluation plan](../evals/agent_cases.md).
 
 ## Workflow
 
@@ -58,7 +58,7 @@ flowchart TD
 | Documented estimated payments | 10,000.00 |
 | Preliminary regular-tax balance | 6,359.00 |
 
-Status: READY FOR HUMAN REVIEW, not approval. See the [five-company workpaper](examples/companies/tax_workpapers.xlsx) and [150-case workpaper](examples/demo/tax_workpapers.xlsx).
+Status: READY FOR HUMAN REVIEW, not approval. See the [five-company workpaper](../examples/companies/tax_workpapers.xlsx) and [150-case workpaper](../examples/demo/tax_workpapers.xlsx).
 
 ## Quick start (Windows)
 
@@ -77,7 +77,7 @@ On macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python` in place of th
 
 ### Input formats
 
-Use `data/synthetic.json`, `.csv`, or `.xlsx` with the same CLI; choose a different output folder for each run. The CSV and XLSX formats carry nested JSON records in a single `record_json` text column, not arbitrary financial spreadsheets. See the [input contract](docs/data-dictionary.md) for all fields and template examples. The five separate company datasets contain simplified income/expense statements, summarized end-of-year balances, assets where applicable, and supporting attestations; they are not complete GAAP statements or double-entry trial balances.
+Use `data/synthetic.json`, `.csv`, or `.xlsx` with the same CLI; choose a different output folder for each run. The CSV and XLSX formats carry nested JSON records in a single `record_json` text column, not arbitrary financial spreadsheets. See the [input contract](data-dictionary.md) for all fields and template examples. The five separate company datasets contain simplified income/expense statements, summarized end-of-year balances, assets where applicable, and supporting attestations; they are not complete GAAP statements or double-entry trial balances.
 
 ### Generated output
 
@@ -93,7 +93,7 @@ Open the entire repository in a local Codex client. The project-scoped Skill is 
 
 > Use $taxguard to review data/fictional_companies/mixed.json using the installed virtual-environment Python. Write reports to output/agent-mixed. Explain the permanent and temporary differences and the required human review without changing the deterministic findings.
 
-Confirm visible Skill discovery and actual command execution before claiming Agent evaluation. See [Agent evaluation cases](evals/agent_cases.md). The Skill is a reusable instruction file, not a hosted AI service or GitHub-native plugin.
+Confirm visible Skill discovery and actual command execution before claiming Agent evaluation. See [Agent evaluation cases](../evals/agent_cases.md). The Skill is a reusable instruction file, not a hosted AI service or GitHub-native plugin.
 
 ## Sources and scope
 
@@ -103,14 +103,14 @@ Confirm visible Skill discovery and actual command execution before claiming Age
 - [2025 IRS Publication 334](https://www.irs.gov/publications/p334): general economic performance principle.
 - [Schedule M-3 instructions](https://www.irs.gov/instructions/i1120sm3): scope threshold.
 
-Read the [rule register](docs/tax-rules.md) and [limitations](docs/limitations.md) before interpreting results. Human attestations are required for actual eligibility; the engine does not establish tax treatment independently. It does not compute §179, bonus depreciation, interest or charity limitations, NOL utilization, credits, CAMT or other taxes. No tax returns, state or international rules, actual records, payments or elections. Tax rates and safeguards are locked for this version; hypothetical changes must not be treated as law.
+Read the [rule register](tax-rules.md) and [limitations](limitations.md) before interpreting results. Human attestations are required for actual eligibility; the engine does not establish tax treatment independently. It does not compute §179, bonus depreciation, interest or charity limitations, NOL utilization, credits, CAMT or other taxes. No tax returns, state or international rules, actual records, payments or elections. Tax rates and safeguards are locked for this version; hypothetical changes must not be treated as law.
 
 ## Security and development
 
-See [security](SECURITY.md), [architecture](docs/architecture.md), [dependencies](docs/dependencies.md), and [contributing](CONTRIBUTING.md). Input data is untrusted; no embedded instructions are executed. The Python workflow is offline, and spreadsheet formulas from inputs are rejected. Report text is inert. A human must review any result. The original AuditGuard project remains separate and unchanged.
+See [security](../SECURITY.md), [architecture](architecture.md), [dependencies](dependencies.md), and [contributing](../CONTRIBUTING.md). Input data is untrusted; no embedded instructions are executed. The Python workflow is offline, and spreadsheet formulas from inputs are rejected. Report text is inert. A human must review any result. The original AuditGuard project remains separate and unchanged.
 
 Next steps: genuine Codex evaluation, hosted CI verification, independent tax-professional review, richer source ledgers, multi-year depreciation and NOL evidence review. New tax treatments require authoritative research and regression tests.
 
 ## License
 
-Released under the [MIT License](LICENSE), with project-level attribution to TaxGuard AI contributors. Commercial reuse is permitted subject to the license terms. This educational prototype is not validated for production tax preparation, confidential taxpayer data or filing. No professional tax advice or warranty is provided. Nothing has been published by this build.
+Released under the [MIT License](../LICENSE), with project-level attribution to TaxGuard AI contributors. Commercial reuse is permitted subject to the license terms. This educational prototype is not validated for production tax preparation, confidential taxpayer data or filing. No professional tax advice or warranty is provided. Nothing has been published by this build.

@@ -1,0 +1,208 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-ENG-02",
+  "year": 2025,
+  "entity": "individual",
+  "status": "PARTIAL DRAFT FOR HUMAN REVIEW",
+  "document_register": [
+    {
+      "id": "DOC-1",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-2",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "wages",
+      "amount": "70000.00",
+      "document": "DOC-1",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "8000.00",
+      "document": "DOC-1",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "70000.00",
+      "document": "DOC-1",
+      "location": "social_security_wages",
+      "method": "structured input"
+    },
+    {
+      "field": "wages",
+      "amount": "60000.00",
+      "document": "DOC-2",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "6000.00",
+      "document": "DOC-2",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "60000.00",
+      "document": "DOC-2",
+      "location": "social_security_wages",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "W-2",
+    "W-2"
+  ],
+  "issues": [],
+  "calculation": {
+    "agi": "130000.00",
+    "standard_deduction": "31500",
+    "taxable_income": "98500.00",
+    "regular_tax_estimate": "11498.00",
+    "payments": "14000.00",
+    "estimated_balance": "-2502.00"
+  },
+  "return_lines": [
+    {
+      "form": "1040",
+      "line": "1a",
+      "amount": "130000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "2b",
+      "amount": "0",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "3b",
+      "amount": "0",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "9",
+      "amount": "130000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "11a",
+      "amount": "130000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "11b",
+      "amount": "130000.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "12e",
+      "amount": "31500",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    },
+    {
+      "form": "1040",
+      "line": "15",
+      "amount": "98500.00",
+      "source": [
+        "DOC-1",
+        "DOC-1",
+        "DOC-1",
+        "DOC-2",
+        "DOC-2",
+        "DOC-2"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review"
+    }
+  ],
+  "prior_comparison": [],
+  "client_questions": [],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer"
+}
