@@ -1,0 +1,79 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-V3-20",
+  "year": 2025,
+  "entity": "partnership",
+  "status": "REVIEW REQUIRED",
+  "document_register": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "wages",
+      "amount": "60000.00",
+      "document": "DOC-W1",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "6000.00",
+      "document": "DOC-W1",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "60000.00",
+      "document": "DOC-W1",
+      "location": "social_security_wages",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "W-2"
+  ],
+  "issues": [
+    {
+      "code": "ENTITY_SCOPE",
+      "detail": "Entity classification, allocations and return preparation require professional research"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "Entity classification, allocations and return preparation require professional research"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer",
+  "version": "3.0.0",
+  "review_checks": [
+    {
+      "check": "unique return lines",
+      "pass": true
+    },
+    {
+      "check": "blocked return lines absent",
+      "pass": true
+    }
+  ],
+  "input_fingerprint": "e611410162fbd7726f6bd07fc505106bf50e9e364867e4f331709da9c440d780",
+  "reviewer_notes": [
+    {
+      "id": "NOTE-1",
+      "code": "ENTITY_SCOPE",
+      "status": "open",
+      "detail": "Entity classification, allocations and return preparation require professional research"
+    }
+  ]
+}

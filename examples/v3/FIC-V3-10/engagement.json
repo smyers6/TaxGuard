@@ -1,0 +1,79 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-V3-10",
+  "year": 2025,
+  "entity": "individual",
+  "status": "REVIEW REQUIRED",
+  "document_register": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "wages",
+      "amount": "60000.00",
+      "document": "DOC-W1",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "6000.00",
+      "document": "DOC-W1",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "60000.00",
+      "document": "DOC-W1",
+      "location": "social_security_wages",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "W-2"
+  ],
+  "issues": [
+    {
+      "code": "SCOPE",
+      "detail": "Reviewer must confirm scope and absence of other tax issues"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "Reviewer must confirm scope and absence of other tax issues"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer",
+  "version": "3.0.0",
+  "review_checks": [
+    {
+      "check": "unique return lines",
+      "pass": true
+    },
+    {
+      "check": "blocked return lines absent",
+      "pass": true
+    }
+  ],
+  "input_fingerprint": "a3826ef3045e5f2d6a59fd96c57155d4743259e6b860d90ccea211b2e2191015",
+  "reviewer_notes": [
+    {
+      "id": "NOTE-1",
+      "code": "SCOPE",
+      "status": "open",
+      "detail": "Reviewer must confirm scope and absence of other tax issues"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "FIC-V3-18",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "60000",
+      "withholding": "4000",
+      "social_security_wages": "60000"
+    },
+    {
+      "id": "DOC-P1",
+      "type": "estimated-payments",
+      "year": 2025,
+      "payments": "1000"
+    }
+  ],
+  "expected_documents": [
+    "W-2",
+    "estimated-payments"
+  ],
+  "whole_dollar_confirmed": true,
+  "scenario_description": "Estimated payments included separately"
+}

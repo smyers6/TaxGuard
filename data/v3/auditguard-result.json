@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0.0",
+  "accepted_adjustment_ids": [
+    "AJE-C03-01",
+    "AJE-C03-03"
+  ],
+  "confirmed_adjusted_trial_balance": [
+    {
+      "account": "Cash",
+      "classification": "current_asset",
+      "debit": "70000.00",
+      "credit": "0.00",
+      "signed_balance": "70000.00"
+    },
+    {
+      "account": "Common stock",
+      "classification": "equity",
+      "debit": "0.00",
+      "credit": "50000",
+      "signed_balance": "-50000"
+    },
+    {
+      "account": "Deferred revenue",
+      "classification": "current_liability",
+      "debit": "0.00",
+      "credit": "18000.00",
+      "signed_balance": "-18000.00"
+    },
+    {
+      "account": "Operating expense",
+      "classification": "expense",
+      "debit": "4000.00",
+      "credit": "0.00",
+      "signed_balance": "4000.00"
+    },
+    {
+      "account": "Receivables",
+      "classification": "current_asset",
+      "debit": "5000.00",
+      "credit": "0.00",
+      "signed_balance": "5000.00"
+    },
+    {
+      "account": "Revenue",
+      "classification": "revenue",
+      "debit": "0.00",
+      "credit": "11000.00",
+      "signed_balance": "-11000.00"
+    }
+  ],
+  "source_period": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "record": {
+    "id": "FIC-AG-01",
+    "synthetic": true,
+    "year": 2025,
+    "entity": "domestic_c_corp",
+    "period_start": "2025-01-01",
+    "period_end": "2025-12-31",
+    "method": "accrual",
+    "scope_reviewed": true,
+    "special_issues": [],
+    "balance_sheet": {
+      "assets": "75000.00",
+      "liabilities": "18000.00",
+      "equity": "57000.00"
+    },
+    "book_income": "7000.00",
+    "estimated_payments": "1000.00",
+    "payments_documented": true,
+    "books_reconciled": true,
+    "items": [
+      {
+        "id": "AG-1",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "4000.00",
+        "date": "2025-12-31",
+        "currency": "USD",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true,
+        "evidence": "SYNTHETIC rent expense stipulated current deductible for exercise"
+      },
+      {
+        "id": "AG-2",
+        "category": "income",
+        "kind": "income",
+        "amount": "11000.00",
+        "date": "2025-12-31",
+        "currency": "USD",
+        "documented": true,
+        "business_purpose": true,
+        "treatment_verified": true,
+        "evidence": "SYNTHETIC revenue timing independently stipulated for exercise; not inferred from book accounting"
+      }
+    ],
+    "assets": []
+  },
+  "tax_review": {
+    "id": "FIC-AG-01",
+    "status": "READY FOR HUMAN REVIEW",
+    "risk": "low",
+    "book_income": "7000.00",
+    "calculated_book_income": "7000.00",
+    "book_tie": true,
+    "permanent": "0.00",
+    "temporary": "0.00",
+    "taxable_income": "7000.00",
+    "regular_tax": "1470.00",
+    "estimated_payments": "1000.00",
+    "balance_due": "470.00",
+    "findings": [],
+    "controls": [
+      {
+        "code": "ENTITY_ID",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Synthetic company ID required"
+      },
+      {
+        "code": "SYNTHETIC",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only synthetic inputs permitted"
+      },
+      {
+        "code": "YEAR",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only calendar 2025 supported"
+      },
+      {
+        "code": "ENTITY",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Domestic C corporations only"
+      },
+      {
+        "code": "PERIOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Full calendar year required"
+      },
+      {
+        "code": "METHOD",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Only accrual-method cases supported"
+      },
+      {
+        "code": "SCOPE_ATTESTATION",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Reviewer must attest all special issues were screened"
+      },
+      {
+        "code": "BALANCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Assets must equal liabilities plus equity"
+      },
+      {
+        "code": "M3",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "RM3",
+        "detail": "M-3 threshold reached; out of scope"
+      },
+      {
+        "code": "PAYMENT_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Estimated payment evidence required"
+      },
+      {
+        "code": "BOOK_EVIDENCE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Book records must be reconciled"
+      },
+      {
+        "code": "ITEMS",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "At least one income/expense line required"
+      },
+      {
+        "code": "ASSET_REGISTER",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Complete asset list required"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BUSINESS_PURPOSE",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Documented business purpose required"
+      },
+      {
+        "code": "ORDINARY_VERIFIED",
+        "item": "AG-1",
+        "result": "PASS",
+        "rule": "R162",
+        "detail": "Reviewer must confirm ordinary, necessary, current deductible cost and no special limitation"
+      },
+      {
+        "code": "LINE_ID",
+        "item": "AG-2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Line ID missing or duplicate"
+      },
+      {
+        "code": "EVIDENCE",
+        "item": "AG-2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Supporting evidence required"
+      },
+      {
+        "code": "LINE_DATE",
+        "item": "AG-2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Valid in-period date required"
+      },
+      {
+        "code": "CURRENCY",
+        "item": "AG-2",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "USD only"
+      },
+      {
+        "code": "BOOK_TIE",
+        "item": "entity",
+        "result": "PASS",
+        "rule": "POLICY",
+        "detail": "Income less expenses must equal declared after-tax book income"
+      }
+    ],
+    "lines": [
+      {
+        "id": "AG-1",
+        "kind": "expense",
+        "category": "rent",
+        "book": "4000.00",
+        "tax": "4000.00",
+        "adjustment": "-0.00",
+        "difference": "none",
+        "rule": "R162",
+        "evidence": "SYNTHETIC rent expense stipulated current deductible for exercise"
+      },
+      {
+        "id": "AG-2",
+        "kind": "income",
+        "category": "income",
+        "book": "11000.00",
+        "tax": "11000.00",
+        "adjustment": "0.00",
+        "difference": "none",
+        "rule": "R61",
+        "evidence": "SYNTHETIC revenue timing independently stipulated for exercise; not inferred from book accounting"
+      }
+    ],
+    "trial_balance": [
+      {
+        "id": "AG-1",
+        "category": "rent",
+        "kind": "expense",
+        "amount": "4000.00",
+        "book_effect": "-4000.00",
+        "evidence": "SYNTHETIC rent expense stipulated current deductible for exercise"
+      },
+      {
+        "id": "AG-2",
+        "category": "income",
+        "kind": "income",
+        "amount": "11000.00",
+        "book_effect": "11000.00",
+        "evidence": "SYNTHETIC revenue timing independently stipulated for exercise; not inferred from book accounting"
+      }
+    ],
+    "assets": [],
+    "owner": "Qualified corporate tax reviewer",
+    "approval_required": true,
+    "policy_version": "2025.1",
+    "skill_version": "1.0.0"
+  },
+  "status": "READY FOR HUMAN REVIEW",
+  "limitations": [
+    "Fictional confirmation supplied by fixture or human; not an actual approval.",
+    "Separate current-tax treatment attestations required. No depreciation/COGS or unsupported category assumptions."
+  ]
+}

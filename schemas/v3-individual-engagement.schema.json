@@ -1,0 +1,10 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"urn:taxguard:synthetic-individual-engagement:3.0.0",
+ "title":"Restricted synthetic 2025 individual engagement",
+ "type":"object",
+ "required":["id","synthetic","year","entity","filing_status","scope_reviewed","special_issues","standard_deduction_eligible","no_other_taxes_or_credits","documents","expected_documents"],
+ "properties":{
+   "id":{"type":"string","pattern":"^FIC-[A-Z0-9-]{1,40}$"},"synthetic":{"const":true},"year":{"const":2025},"entity":{"const":"individual"},"filing_status":{"enum":["single","joint","head","separate"]},"scope_reviewed":{"type":"boolean"},"special_issues":{"type":"array","items":{"type":"string"}},"standard_deduction_eligible":{"type":"boolean"},"no_other_taxes_or_credits":{"type":"boolean"},"whole_dollar_confirmed":{"type":"boolean"},"expected_documents":{"type":"array","items":{"type":"string"}},"income_sources":{"type":"array","items":{"type":"string"}},"confirmed_corrections":{"type":"object","additionalProperties":{"type":"string"}},"documents":{"type":"array","items":{"type":"object","required":["id","type","year"],"properties":{"id":{"type":"string","pattern":"^DOC-[A-Z0-9-]{1,40}$"},"year":{"const":2025},"type":{"type":"string"}}}}
+ },"additionalProperties":true
+}

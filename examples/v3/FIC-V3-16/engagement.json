@@ -1,0 +1,474 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-V3-16",
+  "year": 2025,
+  "entity": "individual",
+  "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+  "document_register": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "status": "structured fields extracted"
+    },
+    {
+      "id": "DOC-I1",
+      "type": "1099-INT",
+      "year": 2025,
+      "status": "structured fields extracted"
+    }
+  ],
+  "source_index": [
+    {
+      "field": "wages",
+      "amount": "59000.00",
+      "document": "DOC-W1",
+      "location": "wages",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "5500.00",
+      "document": "DOC-W1",
+      "location": "withholding",
+      "method": "structured input"
+    },
+    {
+      "field": "social_security_wages",
+      "amount": "59000.00",
+      "document": "DOC-W1",
+      "location": "social_security_wages",
+      "method": "structured input"
+    },
+    {
+      "field": "interest",
+      "amount": "1000.00",
+      "document": "DOC-I1",
+      "location": "interest",
+      "method": "structured input"
+    },
+    {
+      "field": "withholding",
+      "amount": "100.00",
+      "document": "DOC-I1",
+      "location": "withholding",
+      "method": "structured input"
+    }
+  ],
+  "required_documents": [
+    "W-2",
+    "1099-INT"
+  ],
+  "issues": [],
+  "calculation": {
+    "agi": "60000.00",
+    "standard_deduction": "15750",
+    "taxable_income": "44250.00",
+    "regular_tax_estimate": "5071.50",
+    "payments": "5600.00",
+    "regular_tax_table": "5075",
+    "table_overpayment": "525.00",
+    "table_balance_due": "0"
+  },
+  "return_lines": [
+    {
+      "form": "1040",
+      "line": "1a",
+      "amount": "59000.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:1a",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "wages"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "2b",
+      "amount": "1000.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:2b",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "interest"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "3b",
+      "amount": "0",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:3b",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "ordinary_dividends"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "9",
+      "amount": "60000.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:9",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:1a",
+        "1040:2b",
+        "1040:3b"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "11a",
+      "amount": "60000.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:11a",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:9"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "11b",
+      "amount": "60000.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:11b",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:11a"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "12e",
+      "amount": "15750",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:12e",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "confirmed filing status",
+        "standard deduction eligibility"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "15",
+      "amount": "44250.00",
+      "source": [
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-W1",
+        "DOC-I1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:15",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:11b",
+        "1040:12e"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "16",
+      "amount": "5075",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-TABLE",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:16",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:15",
+        "verified tax table band",
+        "filing status"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "24",
+      "amount": "5075",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-TABLE",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:24",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:16",
+        "confirmed no additional taxes or credits"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "25a",
+      "amount": "5500.00",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-PAYMENTS",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:25a",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "W-2 withholding"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "25b",
+      "amount": "100.00",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-PAYMENTS",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:25b",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1099 withholding"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "25d",
+      "amount": "5600.00",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-PAYMENTS",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:25d",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:25a",
+        "1040:25b"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "26",
+      "amount": "0",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-PAYMENTS",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:26",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "estimated payments"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "33",
+      "amount": "5600.00",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-PAYMENTS",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:33",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:25d",
+        "1040:26"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "34",
+      "amount": "525.00",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-TABLE",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:34",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:33",
+        "1040:24"
+      ]
+    },
+    {
+      "form": "1040",
+      "line": "37",
+      "amount": "0",
+      "source": [
+        "DOC-W1",
+        "DOC-I1"
+      ],
+      "rule": "IND2025-TABLE",
+      "status": "pending human review",
+      "tax_year": 2025,
+      "calculation_id": "1040:37",
+      "workpaper": "Draft Return Lines",
+      "authority": "https://www.irs.gov/instructions/i1040gi",
+      "dependencies": [
+        "1040:24",
+        "1040:33"
+      ]
+    }
+  ],
+  "prior_comparison": [],
+  "client_questions": [],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes",
+    "Line 16 uses selected verified IRS tax-table band; remaining return eligibility and all omitted fields require human review."
+  ],
+  "reviewer": "Qualified tax reviewer",
+  "version": "3.0.0",
+  "review_checks": [
+    {
+      "check": "unique return lines",
+      "pass": true
+    },
+    {
+      "check": "blocked return lines absent",
+      "pass": true
+    },
+    {
+      "check": "income source tie",
+      "pass": true
+    },
+    {
+      "check": "AGI tie",
+      "pass": true
+    },
+    {
+      "check": "standard deduction tie",
+      "pass": true
+    },
+    {
+      "check": "taxable income tie",
+      "pass": true
+    },
+    {
+      "check": "source identifiers exist",
+      "pass": true
+    },
+    {
+      "check": "tax table range",
+      "pass": true
+    },
+    {
+      "check": "payment tie",
+      "pass": true
+    },
+    {
+      "check": "balance tie",
+      "pass": true
+    },
+    {
+      "check": "total tax tie",
+      "pass": true
+    }
+  ],
+  "input_fingerprint": "b559d763dc36461bd4f7978bcfbf253c5a67262cb3aeca76feae813e14c45ef8",
+  "reviewer_notes": []
+}
