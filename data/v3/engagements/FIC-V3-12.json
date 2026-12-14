@@ -1,0 +1,26 @@
+{
+  "id": "FIC-V3-12",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": false,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "60000",
+      "withholding": "6000",
+      "social_security_wages": "60000"
+    }
+  ],
+  "expected_documents": [
+    "W-2"
+  ],
+  "whole_dollar_confirmed": true,
+  "scenario_description": "Dependent or deduction status not confirmed"
+}

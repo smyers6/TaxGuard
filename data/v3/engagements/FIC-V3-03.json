@@ -1,0 +1,26 @@
+{
+  "id": "FIC-V3-03",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "head",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "67875",
+      "withholding": "5000",
+      "social_security_wages": "67875"
+    }
+  ],
+  "expected_documents": [
+    "W-2"
+  ],
+  "whole_dollar_confirmed": true,
+  "scenario_description": "Confirmed head of household, no credits"
+}

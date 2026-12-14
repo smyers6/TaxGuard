@@ -18,3 +18,5 @@ jobs:
       - run: python -m unittest discover -v
       - run: python -m evals.software_eval
       - run: python -m taxguard data/synthetic.json --out output/ci
+      - run: python -m evals.v3_eval
+      - run: python -m taxguard.integration_demo

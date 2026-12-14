@@ -1,10 +1,13 @@
 ---
 name: taxguard
-description: Prepare synthetic 2025 tax engagement worksheets, organize documents, identify missing information, or review domestic C-corporation book-to-tax reconciliations. Never file or approve returns.
+description: Prepare synthetic 2025 tax engagements, extract explicit document templates, prepare partial return worksheets, reconcile corporate book-to-tax records, and explain review findings. Never file or approve returns.
 ---
-# TaxGuard AI v2.0.0
+# TaxGuard AI v3.0.0
 
-## Engagement preparation
+## v3 document-to-draft workflow
+Read `references/v3-workflows.md` and the repository support matrix. Use `python -m taxguard.v3 <synthetic JSON> --out <new directory>` for v3, optionally `--documents <directory>`. Read actual generated JSON, source provenance, return lines and review checks. Use the AuditGuard adapter only with independently confirmed synthetic adjustments and tax treatments. No live Agent evaluation has been performed.
+
+## Legacy v2 engagement preparation
 For fictional intake, document classification, missing fields, individual bracket estimates, provisional Schedule C/SE, partial return lines, prior-year comparison, client questions or reviewer handoff, read `docs/preparation-guide.md` and `docs/form-support.md`. Run `python -m taxguard.preparation <synthetic JSON> --out <new local directory>` and explain the actual output. For partnerships, S corporations, state tax, credits, planning, deadlines, complex depreciation and tax research, identify missing facts and verify authorities; do not invent calculations or claim unsupported preparation. Document extraction is structured only. No external actions.
 
 ## Legacy corporate workflow

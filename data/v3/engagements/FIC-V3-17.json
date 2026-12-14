@@ -1,0 +1,35 @@
+{
+  "id": "FIC-V3-17",
+  "synthetic": true,
+  "year": 2025,
+  "entity": "individual",
+  "filing_status": "single",
+  "scope_reviewed": true,
+  "special_issues": [],
+  "standard_deduction_eligible": true,
+  "no_other_taxes_or_credits": true,
+  "documents": [
+    {
+      "id": "DOC-W1",
+      "type": "W-2",
+      "year": 2025,
+      "wages": "59000",
+      "withholding": "5500",
+      "social_security_wages": "59000"
+    },
+    {
+      "id": "DOC-D1",
+      "type": "1099-DIV",
+      "year": 2025,
+      "ordinary_dividends": "1000",
+      "qualified_dividends": "500",
+      "withholding": "0"
+    }
+  ],
+  "expected_documents": [
+    "W-2",
+    "1099-DIV"
+  ],
+  "whole_dollar_confirmed": true,
+  "scenario_description": "Qualified dividends need preferential rate review"
+}

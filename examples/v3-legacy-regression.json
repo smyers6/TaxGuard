@@ -1,0 +1,33 @@
+{
+  "records": 150,
+  "patterns": 50,
+  "classification": [
+    150,
+    150
+  ],
+  "calculation": [
+    69,
+    69
+  ],
+  "exception_recall": [
+    102,
+    102
+  ],
+  "false_positive": [
+    0,
+    69
+  ],
+  "escalation_failures": [
+    0,
+    60
+  ],
+  "reconciliation": [
+    69,
+    69
+  ],
+  "full_expected_matches": [
+    150,
+    150
+  ],
+  "failures": []
+}

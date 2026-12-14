@@ -8,3 +8,10 @@
 ## 2.0.0 — educational preparation extension
 - Added structured synthetic intake, document register, partial 1040/1120 line worksheets, bracket estimates, provisional Schedule C/SE calculations, variance checks and reviewer handoff.
 - Preserved original corporate engine and tests. Unsupported tax issues block draft line output.
+
+## 3.0.0 — local educational release
+
+- Retains original corporate and v2 workflows, extends document-to-draft preparation in separate module.
+- Adds five-format synthetic template extraction, explicit corrected-document confirmation, source provenance and partial 1040 tax-table-band lookups, independent checks, additional supporting schedules and proposed rollforwards.
+- Adds actual AuditGuard v2 report adapter and local-only browser demonstration.
+- No official IRS PDF output, full tax return support, live model validation or commercial compliance.

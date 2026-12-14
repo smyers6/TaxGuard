@@ -1,0 +1,72 @@
+{
+  "label": "DRAFT \u2014 EDUCATIONAL SIMULATION \u2014 NOT FOR FILING",
+  "id": "FIC-V3-19",
+  "year": 2025,
+  "entity": "individual",
+  "status": "REVIEW REQUIRED",
+  "document_register": [],
+  "source_index": [],
+  "required_documents": [
+    "W-2"
+  ],
+  "issues": [
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "Obtain W-2"
+    },
+    {
+      "code": "INCOME",
+      "detail": "Confirm income completeness"
+    },
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "Obtain 1 additional W-2 document(s)"
+    }
+  ],
+  "calculation": {},
+  "return_lines": [],
+  "prior_comparison": [],
+  "client_questions": [
+    "Obtain W-2",
+    "Confirm income completeness",
+    "Obtain 1 additional W-2 document(s)"
+  ],
+  "limitations": [
+    "No filing or approval",
+    "Bracket estimate is not IRS tax table; no full individual liability calculation",
+    "Only supported fields mapped; verify all omitted schedules, credits and taxes"
+  ],
+  "reviewer": "Qualified tax reviewer",
+  "version": "3.0.0",
+  "review_checks": [
+    {
+      "check": "unique return lines",
+      "pass": true
+    },
+    {
+      "check": "blocked return lines absent",
+      "pass": true
+    }
+  ],
+  "input_fingerprint": "d422a6fa9f0f9f9104f59114bcbfc2abf5be402b5103174b85925c091c559762",
+  "reviewer_notes": [
+    {
+      "id": "NOTE-1",
+      "code": "MISSING_DOCUMENT",
+      "status": "open",
+      "detail": "Obtain W-2"
+    },
+    {
+      "id": "NOTE-2",
+      "code": "INCOME",
+      "status": "open",
+      "detail": "Confirm income completeness"
+    },
+    {
+      "id": "NOTE-3",
+      "code": "MISSING_DOCUMENT",
+      "status": "open",
+      "detail": "Obtain 1 additional W-2 document(s)"
+    }
+  ]
+}

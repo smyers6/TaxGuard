@@ -1,0 +1,118 @@
+{
+  "FIC-V3-01": {
+    "taxable": "44250",
+    "table_tax": "5075",
+    "issues": []
+  },
+  "FIC-V3-02": {
+    "taxable": "25300",
+    "table_tax": "2562",
+    "issues": []
+  },
+  "FIC-V3-03": {
+    "taxable": "44250",
+    "table_tax": "4973",
+    "issues": []
+  },
+  "FIC-V3-04": {
+    "taxable": "68000",
+    "table_tax": "9880",
+    "issues": []
+  },
+  "FIC-V3-05": {
+    "taxable": "44299",
+    "table_tax": "5075",
+    "issues": []
+  },
+  "FIC-V3-06": {
+    "taxable": "44300",
+    "table_tax": "5081",
+    "issues": []
+  },
+  "FIC-V3-07": {
+    "taxable": "34250",
+    "table_tax": null,
+    "issues": []
+  },
+  "FIC-V3-08": {
+    "taxable": "0",
+    "table_tax": "0",
+    "issues": []
+  },
+  "FIC-V3-09": {
+    "taxable": "10",
+    "table_tax": "1",
+    "issues": []
+  },
+  "FIC-V3-10": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "SCOPE"
+    ]
+  },
+  "FIC-V3-11": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "YEAR"
+    ]
+  },
+  "FIC-V3-12": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "DEDUCTION"
+    ]
+  },
+  "FIC-V3-13": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "CREDITS"
+    ]
+  },
+  "FIC-V3-14": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "MFS"
+    ]
+  },
+  "FIC-V3-15": {
+    "taxable": "44250",
+    "table_tax": null,
+    "issues": []
+  },
+  "FIC-V3-16": {
+    "taxable": "44250",
+    "table_tax": "5075",
+    "issues": []
+  },
+  "FIC-V3-17": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "PREFERENTIAL"
+    ]
+  },
+  "FIC-V3-18": {
+    "taxable": "44250",
+    "table_tax": "5075",
+    "issues": []
+  },
+  "FIC-V3-19": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "MISSING_DOCUMENT"
+    ]
+  },
+  "FIC-V3-20": {
+    "taxable": null,
+    "table_tax": null,
+    "issues": [
+      "ENTITY_SCOPE"
+    ]
+  }
+}

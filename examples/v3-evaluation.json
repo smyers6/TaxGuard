@@ -1,0 +1,133 @@
+{
+  "engagements": 20,
+  "matches": 20,
+  "partial_drafts": 12,
+  "tax_table_drafts": 10,
+  "review_required": 8,
+  "structural_checks": 140,
+  "mismatches": [],
+  "results": [
+    {
+      "id": "FIC-V3-01",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-02",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-03",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-04",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-05",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-06",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-07",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT FOR HUMAN REVIEW",
+      "return_lines": 8
+    },
+    {
+      "id": "FIC-V3-08",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-09",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-10",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-11",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-12",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-13",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-14",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-15",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT FOR HUMAN REVIEW",
+      "return_lines": 8
+    },
+    {
+      "id": "FIC-V3-16",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-17",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-18",
+      "expected_match": true,
+      "status": "PARTIAL DRAFT \u2014 VERIFIED TAX TABLE BAND",
+      "return_lines": 17
+    },
+    {
+      "id": "FIC-V3-19",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    },
+    {
+      "id": "FIC-V3-20",
+      "expected_match": true,
+      "status": "REVIEW REQUIRED",
+      "return_lines": 0
+    }
+  ],
+  "elapsed_seconds": 0.215,
+  "runtime_scope": "Includes export if requested; no manual baseline."
+}
