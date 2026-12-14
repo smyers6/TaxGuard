@@ -1,5 +1,13 @@
 # TaxGuard AI v3.0.0
 
+## Interactive browser lab
+
+[Demo walkthrough](PRODUCT.md) · [Build and tests](docs/browser-release.md) · [Design file](https://www.figma.com/design/jm67FS78nW1zwwnQYT9pjS) · [Design review](DESIGN.md)
+
+Browse 27 fictional files, trace a draft line, compare a correction and export workpapers. Build the static site before opening it. No public deployment is verified.
+
+![TaxGuard case file](docs/screens/desktop.png)
+
 **Open-source educational tax preparation and accounting automation.** TaxGuard combines a reusable Agent Skill with deterministic Python calculation, synthetic document extraction, partial return-line preparation, Excel workpapers, independent reconciliation checks and a local browser interface.
 
 ## What changed in v3

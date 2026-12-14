@@ -1,7 +1,184 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore synthetic tax engagements, trace draft return lines and generate supporting Excel workpapers with TaxGuard AI."><meta property="og:title" content="TaxGuard AI — Tax preparation lab"><meta property="og:description" content="From fictional source documents to reviewable tax workpapers."><title>TaxGuard AI — Tax preparation lab</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="top"><a class="wordmark" href="#home"><span class="mark" aria-hidden="true">T</span> TaxGuard <span class="version">3.0</span></a><nav aria-label="Site navigation"><a href="#method">Methodology</a><a href="https://github.com/smyers6/TaxGuard" rel="noopener noreferrer">Source code ↗</a><button id="launchTop" class="primary">Open workspace</button></nav></header>
-<main id="main"><section id="home" class="landing"><div class="hero"><div class="intro"><p class="eyebrow">Open-source accounting project · 2025 federal tax</p><h1>From source documents to tax workpapers.</h1><p class="lead">Follow a fictional engagement from extracted financial fields through supported tax calculations, draft return lines and independent review.</p><div class="actions"><button id="launch" class="primary">Launch demo <span aria-hidden="true">→</span></button><a class="secondary" href="#method">Explore methodology</a></div><p class="muted small">No account required. Python runs in your browser; first use needs network access to load the runtime.</p></div><div class="preview" aria-label="Live synthetic calculation preview"><div class="preview-bar"><span>FIC-V3-01 / Individual</span><span>2025</span></div><div class="preview-inner"><div class="caption">Illustrative preparation / Form 1040</div><h2>Wage income</h2><div id="homePreview"><p>Starting browser-local Python engine (first load downloads the runtime)…</p></div><div class="preview-foot">Source <strong>DOC-W1</strong> → calculation → return line → workpaper</div></div></div></div><div class="landing-strip"><div><span class="caption">01 / Prepare</span><h3>Review the source</h3><p>Inspect synthetic document fields and correct fictional amounts.</p></div><div><span class="caption">02 / Reconcile</span><h3>Run the calculation</h3><p>See the Python engine's supported tax amounts and limitations.</p></div><div><span class="caption">03 / Review</span><h3>Trace the result</h3><p>Inspect partial return lines, review checks and downloadable workpapers.</p></div></div></section>
-<section id="workspace" class="workspace" hidden><aside class="sidebar"><div class="side-title">Engagement workspace</div><label for="caseSelect">Fictional client</label><select id="caseSelect"></select><p id="caseLabel" class="small muted"></p><nav id="tabs" aria-label="Workspace navigation"></nav><div class="side-bottom"><button id="reset" class="secondary">Reset workspace</button><p class="small muted">Synthetic data only · local progress</p></div></aside><div class="content"><div class="breadcrumb" id="breadcrumb"></div><div class="page-head"><div><p class="caption" id="context"></p><h1 id="pageTitle"></h1><p id="pageSub" class="muted"></p></div><div class="actions"><button id="run" class="primary">Prepare draft</button><button id="xlsx" class="secondary" disabled>Excel ↓</button><button id="zip" class="secondary" disabled>Package ↓</button></div></div><p id="notice" class="notice" role="status">Select a fictional engagement to begin.</p><div id="view"></div></div></section>
-<section id="method" class="method"><div><p class="eyebrow">Methodology</p><h2>Transparent scope, not a filing service.</h2><p>TaxGuard uses deterministic Python calculations and documented assumptions. Partial drafts are not complete tax returns. Selected 2025 federal rules are supported; missing tax-table bands, complex credits, and unsupported situations require review.</p><p><strong>Draft — educational simulation — not for filing.</strong> Do not use actual taxpayer data. No uploads, signing, filing, payments or external communications are available in this public demo.</p></div><div><h3>References and limitations</h3><ul><li><a href="https://github.com/smyers6/TaxGuard/blob/main/docs/v3/support-matrix.md">TaxGuard support matrix ↗</a></li><li><a href="https://www.irs.gov/instructions/i1040gi">IRS Form 1040 instructions ↗</a></li><li><a href="https://www.irs.gov/instructions/i1120">IRS Form 1120 instructions ↗</a></li><li><a href="https://github.com/smyers6/TaxGuard">Repository and license ↗</a></li></ul><details><summary>Rule register and technical scope</summary><pre id="rules">Open to load the project reference register.</pre></details></div></section></main>
-<footer><span>TaxGuard AI · Open-source educational prototype</span><span>Design guidance: <a href="https://github.com/heydamir/unslop">Unslop</a> by Damir Sokolovsky (CC BY 4.0), <a href="https://github.com/Leonxlnx/taste-skill">Taste Skill</a> and <a href="https://github.com/pbakaus/impeccable">Impeccable</a>.</span></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore synthetic tax engagements, trace draft return lines and generate supporting Excel workpapers with TaxGuard AI."
+    />
+    <meta property="og:title" content="TaxGuard AI — Tax preparation lab" />
+    <meta
+      property="og:description"
+      content="From fictional source documents to reviewable tax workpapers."
+    />
+    <title>TaxGuard AI — Tax preparation lab</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="wordmark" href="#home"
+        ><img src="favicon.svg" width="34" alt="" />TaxGuard
+        <small>AI</small></a
+      >
+      <nav aria-label="Site navigation">
+        <a href="#cases" id="library">Engagements</a
+        ><a href="#method">Methodology</a
+        ><a href="https://github.com/smyers6/TaxGuard">GitHub →</a
+        ><button id="launchTop" class="primary">
+          Open workspace <span>→</span>
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="home" class="landing">
+        <div class="hero">
+          <div class="intro">
+            <p class="eyebrow">Federal tax lab &nbsp; / &nbsp; 2025</p>
+            <h1>Every number<br /><em>has a source.</em></h1>
+            <p class="lead">
+              Trace a fictional client’s records through tax calculations, draft
+              returns and Excel workpapers.
+            </p>
+            <div class="actions">
+              <button id="launch" class="primary">
+                Launch live demo <span>→</span></button
+              ><a href="#cases">Browse cases ↓</a>
+            </div>
+            <p class="small muted" id="runtime" role="status">
+              Starting Python in this browser…
+            </p>
+          </div>
+          <div class="stage">
+            <div class="folder">
+              <div class="flap">FIC-V3-01</div>
+              <div class="sheet">
+                <div class="ref">
+                  W-2 &nbsp; / &nbsp; DOC-W1 <span>TY 2025</span>
+                </div>
+                <h2>Wage statement</h2>
+                <div id="homePreview" aria-live="polite">
+                  Reading the sample W-2…
+                </div>
+              </div>
+              <div class="pocket">
+                <svg
+                  id="engraving"
+                  viewBox="0 0 520 160"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                ></svg>
+                <button id="traceHome" disabled>
+                  <small>Form 1040 &nbsp; / &nbsp; Line 1a</small
+                  ><span>Trace wages &nbsp; →</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section id="cases">
+          <div class="lineup">
+            <h2>Inside the case files</h2>
+            <span id="count"></span>
+          </div>
+          <div id="samples"></div>
+          <button id="allCases">Show all engagements ↓</button>
+        </section>
+      </section>
+      <section id="workspace" class="workspace" hidden>
+        <aside class="sidebar">
+          <div class="side-title">Engagement workspace</div>
+          <label for="caseSelect">Fictional client</label
+          ><select id="caseSelect"></select>
+          <p id="caseLabel" class="small muted"></p>
+          <nav id="tabs" aria-label="Workspace navigation"></nav>
+          <div class="side-bottom">
+            <button id="reset" class="secondary">Reset workspace</button>
+            <p class="small muted">Synthetic data only · local progress</p>
+          </div>
+        </aside>
+        <div class="content">
+          <div class="breadcrumb" id="breadcrumb"></div>
+          <div class="page-head">
+            <div>
+              <p class="caption" id="context"></p>
+              <h1 id="pageTitle"></h1>
+              <p id="pageSub" class="muted"></p>
+            </div>
+            <div class="actions">
+              <button id="run" class="primary">Prepare draft</button
+              ><button id="xlsx" class="secondary" disabled>Excel ↓</button
+              ><button id="zip" class="secondary" disabled>Package ↓</button>
+            </div>
+          </div>
+          <p id="notice" class="notice" role="status">
+            Select a fictional engagement to begin.
+          </p>
+          <p class="small">DRAFT — EDUCATIONAL SIMULATION — NOT FOR FILING.</p>
+          <div id="view"></div>
+        </div>
+      </section>
+      <section id="method" class="method">
+        <div>
+          <p class="eyebrow">Methodology</p>
+          <h2>What the draft covers</h2>
+          <p>
+            TaxGuard uses deterministic Python calculations and documented
+            assumptions. Partial drafts are not complete tax returns. Selected
+            2025 federal rules are supported; missing tax-table bands, complex
+            credits, and unsupported situations require review.
+          </p>
+          <p>
+            <strong>Draft — educational simulation — not for filing.</strong> Do
+            not use actual taxpayer data. No uploads, signing, filing, payments
+            or external communications are available in this public demo.
+          </p>
+        </div>
+        <div>
+          <h3>References and limitations</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/smyers6/TaxGuard/blob/main/docs/v3/support-matrix.md"
+                >TaxGuard support matrix →</a
+              >
+            </li>
+            <li>
+              <a href="https://www.irs.gov/instructions/i1040gi"
+                >IRS Form 1040 instructions →</a
+              >
+            </li>
+            <li>
+              <a href="https://www.irs.gov/instructions/i1120"
+                >IRS Form 1120 instructions →</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/smyers6/TaxGuard"
+                >Repository and license →</a
+              >
+            </li>
+          </ul>
+          <details>
+            <summary>Rule register and technical scope</summary>
+            <label>Find a topic <input type="search" id="findRule" /></label>
+            <pre id="rules">Open to load the project reference register.</pre>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>TaxGuard AI · Open-source educational prototype</span
+      ><span
+        >Design guidance:
+        <a href="https://github.com/heydamir/unslop">Unslop</a> by Damir
+        Sokolovsky (CC BY 4.0),
+        <a href="https://github.com/Leonxlnx/taste-skill">Taste Skill</a> and
+        <a href="https://github.com/pbakaus/impeccable">Impeccable</a>.</span
+      >
+    </footer>
+  </body>
+</html>

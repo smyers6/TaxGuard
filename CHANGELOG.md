@@ -15,3 +15,9 @@
 - Adds five-format synthetic template extraction, explicit corrected-document confirmation, source provenance and partial 1040 tax-table-band lookups, independent checks, additional supporting schedules and proposed rollforwards.
 - Adds actual AuditGuard v2 report adapter and local-only browser demonstration.
 - No official IRS PDF output, full tax return support, live model validation or commercial compliance.
+
+## Unreleased browser workspace
+
+- Added a traceable W-2 case file, engagement index, corporate adjustment drilldown, editable review handoff and per-case local progress.
+- Packaged Pyodide and the original Python engine for a static build and portable offline HTML.
+- Restored the separate FastAPI example and regression tests. Added browser API checks, Chromium walkthrough and screen captures.

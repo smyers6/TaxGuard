@@ -21,3 +21,7 @@ htmlcov/
 private/
 client_data/
 returns/
+dist/
+node_modules
+.wheels
+TaxGuard-Demo.html
