@@ -1,0 +1,213 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [4 0 R 6 0 R 8 0 R 10 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3904 >>
+stream
+0.04 0.26 0.19 rg 0 724 612 68 re f 1 1 1 rg BT /F1 17 Tf 42 752 Td (TaxGuard AI   /   Analysis file) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 695 Td (SUMMARY) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 679 Td (Project   |   Northline Supply) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 663 Td (Scope   |   2025   |   US federal   |   C corporation) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 647 Td (Draft only   |   Fictional records. Human review required.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 631 Td (Internal readiness   |   100) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 615 Td (Assumptions   |   Fictional accrual company with supplied permanent and temporary) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 599 Td (differences. No special deductions or credits.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 583 Td (Method   |   Pretax + permanent + temporary. Regular corporate tax at 21% only within) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 567 Td (2025 scope.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 551 Td (Limitations   |   No state, owner income tax, NOL, special deductions or credits. Empty) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 535 Td (amounts are unavailable.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 519 Td (References   |   https://www.irs.gov/pub/irs-pdf/i1120.pdf) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 503 Td (SE method   |   No wages. Apply Schedule SE lines 4a and 7 to 12 within the supported) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 487 Td (range.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 471 Td (Schedule SE   |   https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 455 Td (State notes   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 439 Td (Review score   |   100 less 20 per blocker and 5 per review item. Floor 0. Internal) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 423 Td (only.) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 407 Td (Confirmed scope   |   True) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 391 Td (SOURCE DATA) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 375 Td (Source   |   Label   |   Original   |   Amount   |   Year   |   Category   |   Accepted) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 359 Td (|   Text) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 343 Td (Ledger · B2   |   Revenue   |   480000   |   480000   |   2025   |   Revenue   |   True) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 327 Td (|) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 311 Td (Ledger · B3   |   Cost of goods sold   |   210000   |   210000   |   2025   |   Cost of) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 295 Td (goods sold   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 279 Td (Ledger · B4   |   Operating expenses   |   135000   |   135000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 263 Td (Operating expenses   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 247 Td (Ledger · B5   |   Depreciation and amortization   |   15000   |   15000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 231 Td (Depreciation and amortization   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 215 Td (Ledger · B6   |   Interest expense   |   0   |   0   |   2025   |   Interest expense   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 199 Td (True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 183 Td (Ledger · B7   |   Other income   |   0   |   0   |   2025   |   Other income   |   True) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 167 Td (|) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 151 Td (Ledger · B8   |   Other expenses   |   0   |   0   |   2025   |   Other expenses   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 135 Td (True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 119 Td (Ledger · B9   |   Income tax expense   |   24000   |   24000   |   2025   |   Income tax) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 103 Td (expense   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 87 Td (Ledger · B10   |   Current assets   |   180000   |   180000   |   2025   |   Current) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 71 Td (assets   |   True   |) Tj ET
+BT /F1 9 Tf 42 32 Td (Educational draft  /  Not for filing                               1 of 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4159 >>
+stream
+0.04 0.26 0.19 rg 0 724 612 68 re f 1 1 1 rg BT /F1 17 Tf 42 752 Td (TaxGuard AI   /   Analysis file) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 695 Td (SOURCE DATA / CONTINUED) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 679 Td (Ledger · B11   |   Noncurrent assets   |   120000   |   120000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 663 Td (Noncurrent assets   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 647 Td (Ledger · B12   |   Current liabilities   |   70000   |   70000   |   2025   |   Current) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 631 Td (liabilities   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 615 Td (Ledger · B13   |   Long-term liabilities   |   50000   |   50000   |   2025   |   Long-) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 599 Td (term liabilities   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 583 Td (Ledger · B14   |   Contributed equity   |   90000   |   90000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 567 Td (Contributed equity   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 551 Td (Ledger · B15   |   Retained earnings   |   90000   |   90000   |   2025   |   Retained) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 535 Td (earnings   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 519 Td (Ledger · B16   |   Beginning cash   |   30000   |   30000   |   2025   |   Beginning) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 503 Td (cash   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 487 Td (Ledger · B17   |   Operating activities   |   80000   |   80000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 471 Td (Operating activities   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 455 Td (Ledger · B18   |   Investing activities   |   -25000   |   -25000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 439 Td (Investing activities   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 423 Td (Ledger · B19   |   Financing activities   |   -15000   |   -15000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 407 Td (Financing activities   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 391 Td (Ledger · B20   |   Estimated payments   |   20000   |   20000   |   2025   |   Estimated) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 375 Td (payments   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 359 Td (Ledger · B21   |   Permanent difference   |   4000   |   4000   |   2025   |   Permanent) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 343 Td (difference   |   True   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 327 Td (Ledger · B22   |   Temporary difference   |   -10000   |   -10000   |   2025   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 311 Td (Temporary difference   |   True   |) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 295 Td (STATEMENTS) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 279 Td (Account   |   Prior input   |   Before   |   Adjusted) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 263 Td (Revenue   |   —   |   480,000.00   |   480,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 247 Td (Cost of goods sold   |   —   |   210,000.00   |   210,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 231 Td (Operating expenses   |   —   |   135,000.00   |   135,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 215 Td (Depreciation and amortization   |   —   |   15,000.00   |   15,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 199 Td (Interest expense   |   —   |   0.00   |   0.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 183 Td (Other income   |   —   |   0.00   |   0.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 167 Td (Other expenses   |   —   |   0.00   |   0.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 151 Td (Income tax expense   |   —   |   24,000.00   |   24,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 135 Td (Current assets   |   —   |   180,000.00   |   180,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 119 Td (Noncurrent assets   |   —   |   120,000.00   |   120,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 103 Td (Current liabilities   |   —   |   70,000.00   |   70,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 87 Td (Long-term liabilities   |   —   |   50,000.00   |   50,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 71 Td (Contributed equity   |   —   |   90,000.00   |   90,000.00) Tj ET
+BT /F1 9 Tf 42 32 Td (Educational draft  /  Not for filing                               2 of 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3811 >>
+stream
+0.04 0.26 0.19 rg 0 724 612 68 re f 1 1 1 rg BT /F1 17 Tf 42 752 Td (TaxGuard AI   /   Analysis file) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 695 Td (STATEMENTS / CONTINUED) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 679 Td (Retained earnings   |   —   |   90,000.00   |   90,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 663 Td (Beginning cash   |   —   |   30,000.00   |   30,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 647 Td (Operating activities   |   —   |   80,000.00   |   80,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 631 Td (Investing activities   |   —   |   -25,000.00   |   -25,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 615 Td (Financing activities   |   —   |   -15,000.00   |   -15,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 599 Td (Estimated payments   |   —   |   20,000.00   |   20,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 583 Td (Permanent difference   |   —   |   4,000.00   |   4,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 567 Td (Temporary difference   |   —   |   -10,000.00   |   -10,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 551 Td (Gross profit   |   —   |   270,000.00   |   270,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 535 Td (Income before taxes   |   —   |   120,000.00   |   120,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 519 Td (Net income   |   —   |   96,000.00   |   96,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 503 Td (Total assets   |   —   |   300,000.00   |   300,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 487 Td (Total liabilities   |   —   |   120,000.00   |   120,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 471 Td (Total equity   |   —   |   180,000.00   |   180,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 455 Td (Ending cash   |   —   |   70,000.00   |   70,000.00) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 439 Td (TRIAL BALANCE) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 423 Td (Closing account   |   Debit   |   Credit) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 407 Td (Current assets   |   180,000.00   |   0) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 391 Td (Noncurrent assets   |   120,000.00   |   0) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 375 Td (Current liabilities   |   0   |   70,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 359 Td (Long-term liabilities   |   0   |   50,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 343 Td (Contributed equity   |   0   |   90,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 327 Td (Retained earnings   |   0   |   90,000.00) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 311 Td (JOURNAL) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 295 Td (Date   |   Description   |   Debit account   |   Credit account   |   Amount   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 279 Td (Treatment   |   Reference   |   Active) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 263 Td (ADJUSTMENTS) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 247 Td (Bridge   |   USD) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 231 Td (Pretax   |   120,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 215 Td (Permanent   |   4,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 199 Td (Temporary   |   -10,000.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 183 Td (Tax basis   |   114,000.00) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 167 Td (TAX CALCULATIONS) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 151 Td (Version   |   Entity   |   Pretax   |   Tax basis   |   Regular tax   |   SE tax   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 135 Td (Due / \(excess\)   |   After regular tax) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 119 Td (Baseline   |   C corporation   |   120,000.00   |   114,000.00   |   23,940.00   |   —) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 103 Td (|   3,940.00   |   96,060.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 87 Td (Adjusted   |   C corporation   |   120,000.00   |   114,000.00   |   23,940.00   |   —) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 71 Td (|   3,940.00   |   96,060.00) Tj ET
+BT /F1 9 Tf 42 32 Td (Educational draft  /  Not for filing                               3 of 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2333 >>
+stream
+0.04 0.26 0.19 rg 0 724 612 68 re f 1 1 1 rg BT /F1 17 Tf 42 752 Td (TaxGuard AI   /   Analysis file) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 695 Td (ENTITY COMPARISON) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 679 Td (Entity   |   Pretax   |   Tax basis   |   Regular tax   |   SE tax   |   Due / \(excess\)) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 663 Td (|   After regular tax) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 647 Td (C corporation   |   120,000.00   |   114,000.00   |   23,940.00   |   —   |   3,940.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 631 Td (|   96,060.00) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 615 Td (Sole proprietor   |   120,000.00   |   114,000.00   |   —   |   16,107.69   |   —   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 599 Td (—) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 583 Td (Partnership   |   120,000.00   |   114,000.00   |   —   |   —   |   —   |   —) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 567 Td (S corporation   |   120,000.00   |   114,000.00   |   —   |   —   |   —   |   —) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 551 Td (PLANNING) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 535 Td (Scenario   |   Entity   |   Pretax   |   Tax basis   |   Regular tax   |   SE tax   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 519 Td (Due / \(excess\)   |   After regular tax) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 503 Td (Additional operating costs   |   C corporation   |   110,000.00   |   104,000.00   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 487 Td (21,840.00   |   —   |   1,840.00   |   88,160.00) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 471 Td (FINDINGS) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 455 Td (Source   |   Issue   |   Action   |   Workspace   |   Severity   |   Amount) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 439 Td (REVIEW LOG) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 423 Td (History) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 407 Td (SOURCE NOTES) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 391 Td (Header or note) Tj ET
+0 .34 .22 rg BT /F1 11 Tf 42 375 Td (PLANNING INPUTS) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 359 Td (Name   |   Revenue delta   |   Expense delta   |   Book depreciation delta   |) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 343 Td (Temporary delta) Tj ET
+.1 .16 .15 rg BT /F1 9 Tf 42 327 Td (Additional operating costs   |   0.00   |   10,000.00   |   0.00   |   0.00) Tj ET
+BT /F1 9 Tf 42 32 Td (Educational draft  /  Not for filing                               4 of 4) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000229 00000 n 
+0000000355 00000 n 
+0000004310 00000 n 
+0000004436 00000 n 
+0000008646 00000 n 
+0000008772 00000 n 
+0000012634 00000 n 
+0000012762 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+15147
+%%EOF

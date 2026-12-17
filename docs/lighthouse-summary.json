@@ -1,0 +1,15 @@
+{
+  "version": "12.8.2",
+  "url": "http://127.0.0.1:8082/",
+  "mode": "mobile",
+  "scores": {
+    "performance": 1,
+    "accessibility": 1,
+    "seo": 1
+  },
+  "metrics": {
+    "largest-contentful-paint": "1.8\u00a0s",
+    "total-blocking-time": "50\u00a0ms",
+    "cumulative-layout-shift": "0.002"
+  }
+}

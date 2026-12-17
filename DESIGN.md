@@ -21,3 +21,9 @@ Applied manually from [Taste](https://github.com/Leonxlnx/taste-skill) software 
 9. No automatic motion. Respect reduced-motion preferences.
 
 Verified screenshots in [docs/screens](docs/screens). Wide tables scroll inside their own region. Full screen-reader and contrast certification are outstanding.
+
+## Company analysis update
+
+The application uses DM Sans with a three-stage interactive source, reconciliation and tax display. Tabular amounts and an emerald selection marker distinguish values from labels. Light and dark surfaces retain keyboard focus and honor reduced motion. The separate Figma file documents the earlier edition.
+
+Reviewed UI UX Pro Max (MIT), MotionSites web builder (MIT instructions with separate example and media terms) and Awwwards Skill (MIT). Applied the contrast, hierarchy, staged movement and responsive review guidance manually. No third-party skill scripts, media packs, MCP services or install commands were required. Reviewed the sparse cell approach in AuditGuard 4.0 and the draft comparison flow in Resume Studio 4.2. Implemented the adapted workflows locally with Python and browser controls. No external AI requests.

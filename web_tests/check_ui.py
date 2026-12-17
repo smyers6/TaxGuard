@@ -28,7 +28,7 @@ with sync_playwright() as s:
  p.locator('.wordmark').blur()
  shot(p,'desktop')
  p.click('#allCases')
- assert p.locator('.case').count()==27
+ assert p.locator('#samples .case').count()==27
  p.click('#launch');ready()
  shot(p,'intake')
  wage=p.get_by_label('Wages',exact=True)
@@ -59,7 +59,7 @@ with sync_playwright() as s:
  p.once('dialog',lambda d:d.accept());p.click('#reset');tab('Documents & intake')
  assert float(wage.input_value())==60000
  print('persistence, isolation, reset')
- p.click('.wordmark');p.locator('.case').nth(1).click();ready()
+ p.click('.wordmark');p.locator('#samples .case').nth(1).click();ready()
  p.wait_for_selector('.chart');shot(p,'bridge')
  p.locator('#view .text-button').first.click()
  assert 'Rule' in p.inner_text('.trace')

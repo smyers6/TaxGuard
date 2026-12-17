@@ -69,6 +69,9 @@ def make_export(p,kind):
         return b.getvalue()
 
 def dispatch(path, raw=None):
+    if path.startswith('/lab/'):
+        from lab import route
+        return route(path,raw)
     if path=='/api/demos': return catalog()
     if path.startswith('/api/demo/'): return get_demo(path[len('/api/demo/'):])
     if path=='/api/methodology/rules': return {'authority':(ROOT/'docs/v3/authority-register.md').read_text(),'scope':(ROOT/'docs/v3/support-matrix.md').read_text()}

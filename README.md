@@ -1,5 +1,11 @@
 # TaxGuard AI v3.0.0
 
+## Analysis workspace
+
+[Walkthrough and scope](docs/analysis.md) · [Sample ledger](examples/analysis/Northline-Ledger.xlsx) · [Report](examples/analysis/Northline-Analysis.pdf) · [Excel](examples/analysis/Northline-Analysis.xlsx)
+
+Open **Explore live demo** for Northline Supply or **Start tax analysis** for a new fictional company. Build with `npm install --ignore-scripts`, `python build_demo.py` and `python standalone.py` from this branch. Open TaxGuard-Demo.html in Chromium. The static site is generated under dist. Opening the source index directly skips the build step and will fail.
+
 ## Interactive browser lab
 
 [Demo walkthrough](PRODUCT.md) · [Build and tests](docs/browser-release.md) · [Design file](https://www.figma.com/design/jm67FS78nW1zwwnQYT9pjS) · [Design review](DESIGN.md)

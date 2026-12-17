@@ -21,3 +21,7 @@
 - Added a traceable W-2 case file, engagement index, corporate adjustment drilldown, editable review handoff and per-case local progress.
 - Packaged Pyodide and the original Python engine for a static build and portable offline HTML.
 - Restored the separate FastAPI example and regression tests. Added browser API checks, Chromium walkthrough and screen captures.
+
+## Analysis lab • 2026-12-17
+
+Added a second workspace for synthetic financial statements, source reconciliation, balanced entries, planning comparisons, transparent diagnostics, local project management and PDF/XLSX reports. Preserved the 27-case workflow. See docs/analysis.md for limits and reproducible tests.

@@ -22,7 +22,7 @@ self.onmessage = ({ data: m }) => {
       const py = await (runtime ??= start());
       py.globals.set("request_path", m.path);
       py.globals.set("request_raw", m.raw ?? null);
-      if (m.path.startsWith("/api/export/")) {
+      if (m.path.startsWith("/api/export/")||["/lab/pdf","/lab/xlsx"].includes(m.path)) {
         const proxy = py.runPython("dispatch(request_path, request_raw)");
         const bytes = proxy.toJs();
         proxy.destroy();
@@ -38,8 +38,7 @@ self.onmessage = ({ data: m }) => {
     } catch (err) {
       self.postMessage({
         id: m.id,
-        error:
-          "TaxGuard could not run this request. Check fictional inputs, required confirmations, and browser runtime availability.",
+        error: m.path.startsWith("/lab/") ? (String(err).match(/ValueError: ([^\n]+)/)?.[1]||"Cannot process this file or amount. Check the format and use a smaller, unencrypted file.") : "TaxGuard could not run this request. Check fictional inputs, required confirmations, and browser runtime availability.",
       });
       console.error(err);
     }

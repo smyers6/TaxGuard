@@ -12,7 +12,9 @@
       property="og:description"
       content="From fictional source documents to reviewable tax workpapers."
     />
-    <title>TaxGuard AI — Tax preparation lab</title>
+    <title>TaxGuard AI | Federal tax analysis and workpapers</title>
+<meta property="og:image" content="social.png"><link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TaxGuard AI","applicationCategory":"EducationalApplication","operatingSystem":"Browser","description":"Local analysis of fictional 2025 federal tax records"}</script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="app.js"></script>
@@ -28,31 +30,30 @@
         <a href="#cases" id="library">Engagements</a
         ><a href="#method">Methodology</a
         ><a href="https://github.com/smyers6/TaxGuard">GitHub →</a
-        ><button id="launchTop" class="primary">
-          Open workspace <span>→</span>
+        ><button id="theme" title="Toggle color theme">Dark</button><button id="launchTop" class="primary">
+          Analysis <span>→</span>
         </button>
       </nav>
     </header>
     <main id="main">
       <section id="home" class="landing">
         <div class="hero">
-          <div class="intro">
-            <p class="eyebrow">Federal tax lab &nbsp; / &nbsp; 2025</p>
-            <h1>Every number<br /><em>has a source.</em></h1>
-            <p class="lead">
-              Trace a fictional client’s records through tax calculations, draft
-              returns and Excel workpapers.
-            </p>
-            <div class="actions">
-              <button id="launch" class="primary">
-                Launch live demo <span>→</span></button
-              ><a href="#cases">Browse cases ↓</a>
-            </div>
-            <p class="small muted" id="runtime" role="status">
-              Starting Python in this browser…
-            </p>
-          </div>
-          <div class="stage">
+<div class="intro">
+<p class="eyebrow">2025 &nbsp; / &nbsp; Federal tax workspace</p>
+<h1>Tax intelligence,<br><em>line by line.</em></h1>
+<p class="lead">Turn financial statements into a tax estimate you can trace. Review each adjustment, compare scenarios and export your workpapers.</p>
+<div class="actions"><button id="start" class="primary">Start tax analysis <span>→</span></button><button id="tour">Explore live demo</button></div>
+<p id="runtime" role="status" class="small muted">Loading the local Python engine…</p>
+</div>
+<div id="showcase"><div class="paperstack">
+<div class="ref">Northline Supply &nbsp; / &nbsp; 2025 <span>Fictional</span></div>
+<h2 id="caption">Income statement</h2>
+<div id="demoLines" aria-live="polite">Reading the sample ledger…</div>
+</div><div id="stages" aria-label="Choose analysis step"></div></div>
+</div>
+<div class="rail"><span>01 &nbsp; Import records</span><span>02 &nbsp; Reconcile books</span><span>03 &nbsp; Compare tax</span><span>04 &nbsp; Export reports</span></div>
+<div class="hero example"><div class="intro"><p class="eyebrow">Individual returns</p><h2>Follow a wage to Form 1040.</h2><p class="lead">Open a fictional W-2, correct a source amount and compare the draft with its original calculation.</p><button id="launch" class="primary">Open individual case →</button></div>
+<div class="stage">
             <div class="folder">
               <div class="flap">FIC-V3-01</div>
               <div class="sheet">
@@ -79,7 +80,14 @@
             </div>
           </div>
         </div>
-        <section id="cases">
+        <section id="business">
+<div class="lineup"><h2>Explore Northline Supply</h2><span class="caption">Fictional company</span></div>
+<button class="case" data-mode="Entity comparison"><code>01 / Entity</code><div>Compare the same books across four classifications</div><span>Tax scope</span><b>→</b></button>
+<button class="case" data-mode="Tax planning"><code>02 / Plan</code><div>What if operating expenses rise by $10,000?</div><span>Scenario analysis</span><b>→</b></button>
+<button class="case" data-mode="Compliance review"><code>03 / Review</code><div>Resolve an unverified expense before calculating tax</div><span>Diagnostics</span><b>→</b></button>
+<button class="case" data-mode="Reports"><code>04 / Handoff</code><div>Download the report and inspect the Excel formulas</div><span>PDF and Excel</span><b>→</b></button>
+</section>
+<section id="cases">
           <div class="lineup">
             <h2>Inside the case files</h2>
             <span id="count"></span>
@@ -88,7 +96,8 @@
           <button id="allCases">Show all engagements ↓</button>
         </section>
       </section>
-      <section id="workspace" class="workspace" hidden>
+      <section id="lab" hidden><aside class="sidebar"><div class="side-title">Analysis workspace</div><nav id="modes" aria-label="Analysis"></nav></aside><div class="content"><div class="lineup"><span class="caption" id="projectName"></span><button id="leave">Case library →</button></div><div class="page-head"><h1 id="screen" tabindex="-1"></h1><div class="actions"><button id="saveLab">Save project</button><button id="exportLab" class="primary">Reports ↓</button></div></div><p id="feedback" role="status"></p><div id="bodyLab"></div></div></section>
+<section id="workspace" class="workspace" hidden>
         <aside class="sidebar">
           <div class="side-title">Engagement workspace</div>
           <label for="caseSelect">Fictional client</label
@@ -127,14 +136,12 @@
           <h2>What the draft covers</h2>
           <p>
             TaxGuard uses deterministic Python calculations and documented
-            assumptions. Partial drafts are not complete tax returns. Selected
-            2025 federal rules are supported; missing tax-table bands, complex
+            assumptions. Partial drafts are not complete tax returns. Selected 2025 federal rules are supported. Missing tax-table bands, complex
             credits, and unsupported situations require review.
           </p>
           <p>
             <strong>Draft — educational simulation — not for filing.</strong> Do
-            not use actual taxpayer data. No uploads, signing, filing, payments
-            or external communications are available in this public demo.
+            not use actual taxpayer data. The analysis workspace reads fictional files locally. Saving a project stores readable data in this browser. Delete it in Saved projects. No filing, signing or payment services are provided.
           </p>
         </div>
         <div>
