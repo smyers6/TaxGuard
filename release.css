@@ -251,10 +251,6 @@ body:has(#home[hidden]) .tools{gap:2px}
 @media(min-width:851px) and (max-height:650px){.film #float{width:100%}}
 @media(min-width:851px) and (prefers-reduced-motion:reduce){.film #float{width:100%}}
 @media(min-width:851px) and (max-width:1050px){#home .choices{gap:12px}#home .choices button{padding-inline:12px}}
-#home h1{font-size:clamp(48px,5.55vw,122px);text-transform:none;line-height:1.03;letter-spacing:-.067em}
-#home .pitch{width:49vw}
-#home .pitch p{max-width:39vw}
-#home #opening .kicker{color:#d4efdc}
 #inspector{width:min(720px,95vw);max-width:95vw;overflow:auto}
 #inspector .close{float:right;padding:9px 16px;font-size:19px}
 #inspector h2{font-size:36px}
@@ -270,4 +266,4 @@ body:has(#home[hidden]) .tools{gap:2px}
 #lab details{overflow-wrap:anywhere}
 #home #books [data-project]{background:#102d25;color:white;display:flex}
 :focus-visible{outline:3px solid #c49646!important;outline-offset:3px}
-@media(max-width:850px){#home .pitch{width:100%}#home h1{font-size:11vw}#home .pitch p{max-width:100%}#lab .sidebar{overflow-y:hidden}#inspector{padding:20px}}
+@media(max-width:850px){#lab .sidebar{overflow-y:hidden}#inspector{padding:20px}}
