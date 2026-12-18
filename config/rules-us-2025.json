@@ -1,0 +1,833 @@
+{
+  "version": "US-FED-2025.2",
+  "policy": {
+    "version": "2025.1",
+    "tax_year": 2025,
+    "corporate_rate": "0.21",
+    "meal_fraction": "0.50",
+    "macrs_first_year": {
+      "5": "0.20",
+      "7": "0.1429"
+    },
+    "review_policy": {
+      "require_documentation": true,
+      "unsupported_action": "ESCALATE"
+    }
+  },
+  "rules": {
+    "R61": {
+      "id": "R61",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Taxable ordinary business receipts: no adjustment.",
+      "limits": "Only fully reconciled ordinary income; other income types require review.",
+      "eligibility": "Only fully reconciled ordinary income; other income types require review.",
+      "authority": "IRC §61",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Only fully reconciled ordinary income; other income types require review.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R162": {
+      "id": "R162",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Ordinary and necessary current business expenses: no adjustment.",
+      "limits": "Reviewer must confirm current deduction, business purpose and no special limitation; no capitalization, compensation or related-party analysis.",
+      "eligibility": "Reviewer must confirm current deduction, business purpose and no special limitation; no capitalization, compensation or related-party analysis.",
+      "authority": "IRC §162",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Reviewer must confirm current deduction, business purpose and no special limitation; no capitalization, compensation or related-party analysis.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R274M": {
+      "id": "R274M",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Qualifying meal cost, business purpose, receipt",
+      "method": "Deduct 50% of documented qualifying meals.",
+      "limits": "Reviewer confirms business associate, presence, non-lavish meal and no exception; separately stated food at entertainment events. Per-line rounding to cents is a workpaper convention.",
+      "eligibility": "Reviewer confirms business associate, presence, non-lavish meal and no exception; separately stated food at entertainment events. Per-line rounding to cents is a workpaper convention.",
+      "authority": "IRC §274(k), (n)",
+      "url": "https://www.irs.gov/pub/irs-prior/p463--2025.pdf",
+      "verified": "2026-12-18",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Reviewer confirms business associate, presence, non-lavish meal and no exception; separately stated food at entertainment events. Per-line rounding to cents is a workpaper convention.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R274E": {
+      "id": "R274E",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Add back nondeductible entertainment.",
+      "limits": "Only confirmed entertainment with no statutory exception; do not classify food as entertainment without review.",
+      "eligibility": "Only confirmed entertainment with no statutory exception; do not classify food as entertainment without review.",
+      "authority": "IRC §274(a), (e)",
+      "url": "https://www.irs.gov/publications/p463",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Only confirmed entertainment with no statutory exception; do not classify food as entertainment without review.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R162F": {
+      "id": "R162F",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Order, payment and exception analysis",
+      "method": "Add back confirmed nondeductible governmental fines.",
+      "limits": "Restitution, remediation, compliance and other exceptions are not calculated.",
+      "eligibility": "Restitution, remediation, compliance and other exceptions are not calculated.",
+      "authority": "IRC §162(f)",
+      "url": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Restitution, remediation, compliance and other exceptions are not calculated.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R275": {
+      "id": "R275",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Add back book federal income tax expense.",
+      "limits": "Domestic federal income tax expense only, not payroll or state taxes.",
+      "eligibility": "Domestic federal income tax expense only, not payroll or state taxes.",
+      "authority": "IRC §275(a)(1)",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Domestic federal income tax expense only, not payroll or state taxes.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R103": {
+      "id": "R103",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Subtract verified exempt interest recorded in book income.",
+      "limits": "Only independently confirmed exempt interest and no allocable expense issue; no bond-specific analysis.",
+      "eligibility": "Only independently confirmed exempt interest and no allocable expense issue; no bond-specific analysis.",
+      "authority": "IRC §103",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Only independently confirmed exempt interest and no allocable expense issue; no bond-specific analysis.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R461": {
+      "id": "R461",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Add back an expense not deductible this year due to economic performance.",
+      "limits": "Human confirms it is deductible in a later period and no recurring-item or other exception; no automatic reversal or timing determination.",
+      "eligibility": "Human confirms it is deductible in a later period and no recurring-item or other exception; no automatic reversal or timing determination.",
+      "authority": "IRC §461(h)",
+      "url": "https://www.irs.gov/publications/p334",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Human confirms it is deductible in a later period and no recurring-item or other exception; no automatic reversal or timing determination.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R168": {
+      "id": "R168",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Basis, class life, method, service date, convention, exclusions",
+      "method": "First-year GDS half-year table A-1: 5-year 20%; 7-year 14.29%.",
+      "limits": "Only 2025 acquired and Q1–Q3 placed-in-service assets, verified basis/class, 100% business use, documented class-wide bonus election out, no §179, disposal or listed property. 2025 bonus and §179 rules not calculated; escalate.",
+      "eligibility": "Only 2025 acquired and Q1–Q3 placed-in-service assets, verified basis/class, 100% business use, documented class-wide bonus election out, no §179, disposal or listed property. 2025 bonus and §179 rules not calculated; escalate.",
+      "authority": "IRC §168; §179",
+      "url": "https://www.irs.gov/pub/irs-prior/p946--2025.pdf",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Only 2025 acquired and Q1–Q3 placed-in-service assets, verified basis/class, 100% business use, documented class-wide bonus election out, no §179, disposal or listed property. 2025 bonus and §179 rules not calculated; escalate.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R11": {
+      "id": "R11",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Reconciled nonnegative federal taxable income",
+      "method": "Regular corporate income tax = positive supported taxable income × 21%.",
+      "limits": "No credits, CAMT, BEAT, other taxes, NOLs or special deductions; balance is regular tax minus documented estimated payments only.",
+      "eligibility": "No credits, CAMT, BEAT, other taxes, NOLs or special deductions; balance is regular tax minus documented estimated payments only.",
+      "authority": "IRC §11(b)",
+      "url": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+      "verified": "2026-12-18",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. No credits, CAMT, BEAT, other taxes, NOLs or special deductions; balance is regular tax minus documented estimated payments only.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R172": {
+      "id": "R172",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Loss and carryforward facts",
+      "method": "Potential losses/carryforwards: escalate; no NOL utilization calculated.",
+      "limits": "Obtain vintage, balances, limitation and ownership-change review. No computed carryforward or refund.",
+      "eligibility": "Obtain vintage, balances, limitation and ownership-change review. No computed carryforward or refund.",
+      "authority": "IRC §172",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Obtain vintage, balances, limitation and ownership-change review. No computed carryforward or refund.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "RM3": {
+      "id": "RM3",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Closing assets",
+      "method": "End-of-year assets at least $10 million: outside this prototype.",
+      "limits": "No consolidated groups; M-1-style reconciliation is not a filed schedule, including for corporations exempt from filing it.",
+      "eligibility": "No consolidated groups; M-1-style reconciliation is not a filed schedule, including for corporations exempt from filing it.",
+      "authority": "Schedule M-3 instructions",
+      "url": "https://www.irs.gov/instructions/i1120sm3",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. No consolidated groups; M-1-style reconciliation is not a filed schedule, including for corporations exempt from filing it.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "R1120": {
+      "id": "R1120",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Screen unsupported taxes, deductions and entity issues.",
+      "limits": "Human verifies all facts and applicability. Interest, charity, capital expenses, research, inventory, related parties and unsupported positions are escalated.",
+      "eligibility": "Human verifies all facts and applicability. Interest, charity, capital expenses, research, inventory, related parties and unsupported positions are escalated.",
+      "authority": "2025 Form 1120 instructions",
+      "url": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Human verifies all facts and applicability. Interest, charity, capital expenses, research, inventory, related parties and unsupported positions are escalated.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "POLICY": {
+      "id": "POLICY",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Domestic C corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Documented ledger amount, category, date and treatment confirmation",
+      "method": "Require evidence, unique IDs, reconciled records, local synthetic data and human approval.",
+      "limits": "Fictional control requirements, not statutory thresholds; source provides context only.",
+      "eligibility": "Fictional control requirements, not statutory thresholds; source provides context only.",
+      "authority": "Synthetic project policy",
+      "url": "https://www.irs.gov/instructions/i1120",
+      "verified": "2026-12-07",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Fictional control requirements, not statutory thresholds; source provides context only.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "IND2025": {
+      "id": "IND2025",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Status, wages, ordinary dividends, interest",
+      "method": "Max(0, ordinary AGI minus basic standard deduction)",
+      "limits": {
+        "single": 15750,
+        "joint": 31500,
+        "separate": 15750,
+        "head": 23625
+      },
+      "eligibility": "Simple status only. Excludes spouse itemization, dependent and age adjustments.",
+      "authority": "IRS i1040gi • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "verified": "2026-12-18",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Simple status only. Excludes spouse itemization, dependent and age adjustments.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "IND2025-TABLE": {
+      "id": "IND2025-TABLE",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Taxable income and status",
+      "method": "Choose published band by inclusive low and exclusive high",
+      "limits": [
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          15,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          15,
+          25,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          25,
+          50,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          50,
+          75,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          25000,
+          25050,
+          2765,
+          2526,
+          2765,
+          2663
+        ],
+        [
+          25050,
+          25100,
+          2771,
+          2532,
+          2771,
+          2669
+        ],
+        [
+          25100,
+          25150,
+          2777,
+          2538,
+          2777,
+          2675
+        ],
+        [
+          25150,
+          25200,
+          2783,
+          2544,
+          2783,
+          2681
+        ],
+        [
+          25200,
+          25250,
+          2789,
+          2550,
+          2789,
+          2687
+        ],
+        [
+          25250,
+          25300,
+          2795,
+          2556,
+          2795,
+          2693
+        ],
+        [
+          25300,
+          25350,
+          2801,
+          2562,
+          2801,
+          2699
+        ],
+        [
+          25350,
+          25400,
+          2807,
+          2568,
+          2807,
+          2705
+        ],
+        [
+          25400,
+          25450,
+          2813,
+          2574,
+          2813,
+          2711
+        ],
+        [
+          25450,
+          25500,
+          2819,
+          2580,
+          2819,
+          2717
+        ],
+        [
+          25500,
+          25550,
+          2825,
+          2586,
+          2825,
+          2723
+        ],
+        [
+          25550,
+          25600,
+          2831,
+          2592,
+          2831,
+          2729
+        ],
+        [
+          25600,
+          25650,
+          2837,
+          2598,
+          2837,
+          2735
+        ],
+        [
+          44000,
+          44050,
+          5045,
+          4806,
+          5045,
+          4943
+        ],
+        [
+          44050,
+          44100,
+          5051,
+          4812,
+          5051,
+          4949
+        ],
+        [
+          44100,
+          44150,
+          5057,
+          4818,
+          5057,
+          4955
+        ],
+        [
+          44150,
+          44200,
+          5063,
+          4824,
+          5063,
+          4961
+        ],
+        [
+          44200,
+          44250,
+          5069,
+          4830,
+          5069,
+          4967
+        ],
+        [
+          44250,
+          44300,
+          5075,
+          4836,
+          5075,
+          4973
+        ],
+        [
+          44300,
+          44350,
+          5081,
+          4842,
+          5081,
+          4979
+        ],
+        [
+          67750,
+          67800,
+          9825,
+          7656,
+          9825,
+          8086
+        ],
+        [
+          67800,
+          67850,
+          9836,
+          7662,
+          9836,
+          8097
+        ],
+        [
+          67850,
+          67900,
+          9847,
+          7668,
+          9847,
+          8108
+        ],
+        [
+          67900,
+          67950,
+          9858,
+          7674,
+          9858,
+          8119
+        ],
+        [
+          67950,
+          68000,
+          9869,
+          7680,
+          9869,
+          8130
+        ],
+        [
+          68000,
+          68050,
+          9880,
+          7686,
+          9880,
+          8141
+        ],
+        [
+          68050,
+          68100,
+          9891,
+          7692,
+          9891,
+          8152
+        ],
+        [
+          68100,
+          68150,
+          9902,
+          7698,
+          9902,
+          8163
+        ],
+        [
+          68150,
+          68200,
+          9913,
+          7704,
+          9913,
+          8174
+        ],
+        [
+          99950,
+          100000,
+          16909,
+          11823,
+          16909,
+          15170
+        ]
+      ],
+      "eligibility": "35 selected bands only. No interpolation.",
+      "authority": "IRS i1040gi • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. 35 selected bands only. No interpolation.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "IND2025-PAYMENTS": {
+      "id": "IND2025-PAYMENTS",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Withholding and estimated payments",
+      "method": "Supported tax less confirmed payments",
+      "limits": "No additional credits or taxes",
+      "eligibility": "Only after table and eligibility checks",
+      "authority": "IRS i1040gi • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Only after table and eligibility checks",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "BRACKETS": {
+      "id": "BRACKETS",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Taxable income and filing status",
+      "method": "Sum marginal slices. Educational estimate only.",
+      "limits": {
+        "limits": {
+          "single": [
+            11925,
+            48475,
+            103350,
+            197300,
+            250525,
+            626350
+          ],
+          "joint": [
+            23850,
+            96950,
+            206700,
+            394600,
+            501050,
+            751600
+          ],
+          "separate": [
+            11925,
+            48475,
+            103350,
+            197300,
+            250525,
+            375800
+          ],
+          "head": [
+            17000,
+            64850,
+            103350,
+            197300,
+            250500,
+            626350
+          ]
+        },
+        "rates": [
+          "0.10",
+          "0.12",
+          "0.22",
+          "0.24",
+          "0.32",
+          "0.35",
+          "0.37"
+        ]
+      },
+      "eligibility": "Never substitute for an unavailable tax-table row",
+      "authority": "IRS i1040gi • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Never substitute for an unavailable tax-table row",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "SE": {
+      "id": "SE",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Sole proprietor",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Net profit and wage coverage",
+      "method": "92.35% of supported profit, then 12.4% capped plus 2.9% uncapped",
+      "limits": {
+        "floor": 400,
+        "wage_cap": 176100,
+        "model_ceiling": 200000
+      },
+      "eligibility": "No other wages. Additional Medicare and owner income tax excluded.",
+      "authority": "IRS f1040sse • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "verified": "2026-12-18",
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. No other wages. Additional Medicare and owner income tax excluded.",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "C": {
+      "id": "C",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Sole proprietor",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Receipts and confirmed expenses",
+      "method": "Receipts less expenses",
+      "limits": "No QBI or credit calculation",
+      "eligibility": "One business, no unresolved deduction limitations",
+      "authority": "IRS f1040sc • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/f1040sc--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. One business, no unresolved deduction limitations",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "CAP-SUPPORT": {
+      "id": "CAP-SUPPORT",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Proceeds, basis and dates",
+      "method": "Proceeds less basis per transaction",
+      "limits": "No wash sale or tax calculation",
+      "eligibility": "Ordinary capital assets with confirmed basis only",
+      "authority": "IRS p544 • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/p544--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Ordinary capital assets with confirmed basis only",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "RENT-SUPPORT": {
+      "id": "RENT-SUPPORT",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Individual",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Rent, allowed expenses and supplied depreciation",
+      "method": "Rent less expenses and depreciation",
+      "limits": "Before passive and at-risk limitations",
+      "eligibility": "Full-year rental, no personal use",
+      "authority": "IRS p527 • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/p527--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Full-year rental, no personal use",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "PART-SUPPORT": {
+      "id": "PART-SUPPORT",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "Partnership",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Fixed shares and eligible items",
+      "method": "Allocate eligible items by confirmed fixed share",
+      "limits": "No ownership changes or basis analysis",
+      "eligibility": "No special allocations",
+      "authority": "IRS i1065 • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1065--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. No special allocations",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    },
+    "S-SUPPORT": {
+      "id": "S-SUPPORT",
+      "year": 2025,
+      "jurisdiction": "US federal",
+      "entity": "S corporation",
+      "effective": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "inputs": "Daily unchanged shares and items",
+      "method": "Pro rata allocation",
+      "limits": "No owner tax or stock basis calculation",
+      "eligibility": "Constant ownership",
+      "authority": "IRS i1120s • 2025",
+      "url": "https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf",
+      "verified": null,
+      "exceptions": "Outside stated scope or missing evidence: withhold or escalate. Constant ownership",
+      "unsupported": "Other years, state tax and unstated elections. No final return.",
+      "review": "Verify source amounts, eligibility, exceptions and year with a qualified reviewer."
+    }
+  }
+}

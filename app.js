@@ -39,23 +39,7 @@ let state = {
   catalog = [],
   seq = 0,
   busy = false;
-try {
-  const old = JSON.parse(localStorage.getItem(key) || "null");
-  if (old && typeof old === "object" && typeof old.id === "string") {
-    state = { ...state, ...old };
-    state.edits = state.edits || {};
-    state.ack = Array.isArray(state.ack) ? state.ack : [];
-  }
-} catch {}
-function save() {
-  try {
-    localStorage.setItem(key, JSON.stringify(state));
-  } catch {
-    $("caseLabel").style.display = "block";
-    $("caseLabel").textContent =
-      "Storage unavailable. Edits may be lost on refresh.";
-  }
-}
+function save() {} // Temporary cases only
 function node(parent, tag, text, cls) {
   const n = make(tag, text, cls);
   parent.append(n);
@@ -108,9 +92,11 @@ function action(parent, label, fn, cls = "secondary") {
   b.addEventListener("click", fn);
   return b;
 }
-const engineWorker = new Worker(new URL("engine-worker.js", location.href));
 const waitingRequests = new Map();
-let rpcId = 0;
+let rpcId=0;
+let engineWorker;
+function boot(){if(engineWorker)return;engineWorker = new Worker(new URL("engine-worker.js", location.href));
+
 engineWorker.onmessage = ({ data: m }) => {
   const p = waitingRequests.get(m.id);
   if (!p) return;
@@ -135,7 +121,9 @@ engineWorker.onerror = () => {
   }
   waitingRequests.clear();
 };
+}
 async function api(path, body) {
+  boot();
   return new Promise((resolve, reject) => {
     const id = ++rpcId;
     const timer = setTimeout(() => {
@@ -635,7 +623,24 @@ function render() {
     table(
       p,
       ["Calculation", "Amount"],
-      vals.map(([k, v]) => [title(k), money(v)]),
+      vals.map(([k,v])=>{
+        const b=make("button",title(k)+" ↗","text-button");
+        b.onclick=()=>{
+          const box=$("explanation");box.replaceChildren();
+          node(box,"h2",title(k)+" · "+money(v));
+          node(box,"p",state.id+" · 2025 · Calculated · Requires professional review");
+          const corp=!!result.calculation.corporate_review;
+          const rule=corp?(k.includes("tax")?"R11":"R1120"):k.includes("table")?"IND2025-TABLE":k.includes("estimate")?"BRACKETS":k.includes("payment")?"IND2025-PAYMENTS":k.includes("schedule_c")?"C":k.includes("self_employment")?"SE":"IND2025";
+          const explanation={taxable_income:corp?"Book income + permanent + temporary differences":"Ordinary AGI less eligible standard deduction, floored at zero",regular_tax:"Supported taxable income × 21%",regular_tax_table:"Select the verified row for taxable income and filing status",agi:"Sum wages, taxable interest and ordinary dividends",payments:"Withholding plus estimated payments",balance_due:"Supported tax less payments",schedule_c_profit:"Receipts less confirmed expenses"};
+          node(box,"p",explanation[k]||"Review the applicable method and inputs below.");
+          showRule(box,rule);
+          table(box,["Related field","Amount"],vals.map(([f,n])=>[title(f),money(n)]));
+          if(result.source_index.length)table(box,["Source","Location","Field","Amount"],result.source_index.map(x=>[x.document,x.location||x.box,x.field,money(x.amount)]));
+          for(const item of c.lines||[])node(box,"p",item.id+" · "+item.category+" · "+item.book+" → "+item.tax+" · "+item.evidence);
+          $("inspector").showModal();
+        };
+        return [b,money(v)]
+      }),
       [1],
     );
   } else if (state.tab === "Reconciliation") {
@@ -706,6 +711,7 @@ function render() {
           "Source references: " + [...new Set(x.source)].join(", "),
         );
         node(trace, "p", "Dependencies: " + x.dependencies.join(" → "));
+        showRule(trace,x.rule);
         node(trace, "p", "Rule: " + x.rule + " · Workpaper: " + x.workpaper);
         const l = node(trace, "a", "Official IRS instructions →");
         l.href = x.authority;
@@ -1057,7 +1063,7 @@ function engrave() {
     $("engraving").append(curve);
   }
 }
-engrave();
+
 async function visit(id, tab) {
   if (state.id !== id) await loadCase(id);
   if (!data || data.id !== id) return;
@@ -1266,4 +1272,19 @@ $("reset").onclick = () => {
 $("run").onclick = run;
 $("xlsx").onclick = () => download("xlsx");
 $("zip").onclick = () => download("zip");
-init();
+let bootPromise;
+function loadEngagements(){return bootPromise??=init()}
+
+let ruleCache;
+async function showRule(parent,id){
+  const box=node(parent,'details');
+  node(box,'summary',id+' · 2025 federal rule');
+  try{
+    ruleCache??=api('/lab/rules',{year:2025,jur:'US federal'}).then(res=>res.json());
+    const v=(await ruleCache).rules[id];
+    if(!v){node(box,'p','Requires professional review. See the source register for this legacy line.');return}
+    for(const key of ['entity','inputs','method','limits','eligibility','unsupported','review','verified'])
+      node(box,'p',title(key)+' · '+(typeof v[key]==='object'&&v[key]?JSON.stringify(v[key]):v[key]||'Partial validation. Research required.'));
+    if(/^https:\/\//.test(v.url)){const a=node(box,'a',v.authority+' ↗');a.href=v.url;a.target='_blank';a.rel='noopener'}
+  }catch(e){node(box,'p','Rule unavailable. Review required.')}
+}

@@ -28,7 +28,9 @@ for name in [
 ]:
     shutil.copy(root / "node_modules/pyodide" / name, runtime / name)
 wheels = root / ".wheels"
-if not list(wheels.glob("*.whl")):
+import os
+seed=os.environ.get('TG_OFFLINE_SEED')
+if not seed and not list(wheels.glob("*.whl")):
     subprocess.check_call(
         [
             sys.executable,
@@ -46,7 +48,12 @@ if not list(wheels.glob("*.whl")):
 with zipfile.ZipFile(out / "engine.zip", "w", zipfile.ZIP_DEFLATED) as bundle:
     for f in json.loads((root / "runtime-files.json").read_text()):
         bundle.write(root / f, f)
-    for req in (root / "requirements.txt").read_text().splitlines():
+    if seed:
+        with zipfile.ZipFile(seed) as z:
+            for name in z.namelist():
+                if name.split('/')[0].lower().startswith(('pypdf','openpyxl','et_xmlfile','et-xmlfile','xlsxwriter')):
+                    bundle.writestr(name,z.read(name))
+    for req in ([] if seed else (root / "requirements.txt").read_text().splitlines()):
         if not req:
             continue
         pkg, version = req.lower().replace("-", "_").split("==")
@@ -60,5 +67,15 @@ with zipfile.ZipFile(out / "engine.zip", "w", zipfile.ZIP_DEFLATED) as bundle:
             for name in z.namelist():
                 bundle.writestr(name, z.read(name))
 for target, extra in [("app.js", "studio.js"), ("style.css", "studio.css")]:
-    with (out / target).open("a") as f:
-        f.write("\n" + (root / extra).read_text())
+    with (out / target).open("a",encoding="utf8") as f:
+        f.write("\n" + (root / extra).read_text(encoding="utf8"))
+
+import northstar, gzip
+def append(name,data):
+    with (out/name).open('a',encoding='utf8') as fp:fp.write(data)
+append('style.css',(root/'release.css').read_text(encoding='utf8'))
+js=out/'app.js'
+js.write_text(js.read_text(encoding='utf8').replace('DATA_HERE',json.dumps(northstar.model(northstar.BASE,[True]*3),default=float)),encoding='utf8')
+for path in out.rglob('*'):
+    if path.suffix in ('.js','.css','.html','.wasm','.json'):
+        path.with_suffix(path.suffix+'.gz').write_bytes(gzip.compress(path.read_bytes(),mtime=0))

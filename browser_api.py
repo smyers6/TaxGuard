@@ -69,6 +69,9 @@ def make_export(p,kind):
         return b.getvalue()
 
 def dispatch(path, raw=None):
+    if path.startswith('/lab/star/'):
+        import northstar
+        return northstar.dispatch(path,raw)
     if path.startswith('/lab/'):
         from lab import route
         return route(path,raw)

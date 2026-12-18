@@ -1,3 +1,7 @@
+[Educational release candidate — build, rules, checks and limits](docs/education-release.md)
+
+Use fictional data only. Build dist before serving. The release notes supersede earlier browser storage and intake instructions.
+
 # TaxGuard AI v3.0.0
 
 ## Analysis workspace

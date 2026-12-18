@@ -2,11 +2,14 @@ from decimal import Decimal as D
 from pathlib import Path
 import json, io
 from taxguard.engine import money, rnd, valid_date
+from release_rules import select, trace, revision
 from intake import names, totals, extract
 
 policy = json.loads((Path(__file__).parent / "config/tax_rules_2025.json").read_text())
+ruleset=select(2025,'US federal')
+if policy!=ruleset['policy']:raise ValueError('Unverified tax policy change')
 rate = D(policy["corporate_rate"])
-authority = "https://www.irs.gov/pub/irs-pdf/i1120.pdf"
+authority = "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf"
 se_source = "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf"
 
 
@@ -63,6 +66,11 @@ def calc(v):
 
 
 def run(p):
+    result=_run(p)
+    result['trace']=trace(p,result)
+    return result
+
+def _run(p):
     issues = []
 
     def flag(
@@ -76,6 +84,12 @@ def run(p):
     have = set()
     for r in p["rows"]:
         k = r["cat"]
+        if r.get("decision") == "Rejected":
+            flag(r["ref"], "Treatment rejected", "Resolve with documented replacement or exclude in Sources.", "Sources", "Review")
+            continue
+        if r.get("decision") == "Pending":
+            flag(r["ref"], "Unresolved treatment", "Accept or reject the proposal.", "Deductions")
+            continue
         if k == -2:
             continue
         if (
@@ -510,6 +524,37 @@ def report(p, kind):
         rows["Owner allocation"] = [["Owner", "Ordinary income"]] + list(
             r["owners"].items()
         )
+    rows["Reviewer notes"]=[["Question or follow-up"]]+[[q] for q in p.get("reviewerNotes",[])]
+    if p.get("taxTemplates"):
+        rows["Separate templates"]=[["ID","Source","Field","Extracted","Reviewed","Use"]]+[
+            [d["id"],v["location"],v["field"],v["original"],d["corrected"][i],"Review only"]
+            for d in p["taxTemplates"] for i,v in enumerate(d["source"])]
+    rows["Treatment log"]=[["Label","Decision","Source","Amount","Evidence"]]+[
+        [i["label"],i.get("decision","Supplied"),i.get("origin",""),i["value"],i["ref"]]
+        for i in p["rows"] if i.get("decision") or i["cat"] in (19,20)]
+    if c[3] is not None:
+        rows["Draft 1120"]=[["DRAFT - NOT FOR FILING","Regular tax only"],
+            ["28 / 30",c[2]],["J 1a and 12 / 31",c[3]],["J 14 and 23 / 33",v[18] if c[5] is not None else None],
+            ["35 due or (36 excess)",c[5]],["Review all omitted lines",authority]]
+    rows["Version"]=[["DRAFT — EDUCATIONAL SIMULATION — NOT FOR FILING"],["Applied revision",revision(p)],["Rule set",ruleset["version"] if str(p["year"])=="2025" and p["jur"]=="US federal" else "Unsupported"],["Scenarios","Hypothetical only"],["Accounting method",p.get("method","Unconfirmed")]]
+    rows["Calculation trail"]=[["Step","Method","Result","Rule","Status","Inputs"]]+[[s["name"],s["formula"],s["result"],s["rule"],s["status"],str(s["parents"])] for s in r['trace']['steps']]
+    rows["Authority"]=[["ID","Basis","Scope","Source","Verification"]]+[[k,v['authority'],v['eligibility'],v['url'],v['verified'] or 'Research required'] for k,v in ruleset['rules'].items() if k in ('R11','R1120','R274M','R168','R162F','SE')]
+    rows["Reviewer checklist"]=[["Required review","Status"],["Reconcile source and period","Check"],["Verify classification and support","Check"],["Compare taxes and payments","Check"],["Review omitted fields","Open"],["Balance gap",r['gap']]]+[[x[1],x[2]] for x in r["issues"]]
+    if p.get('audit'):
+        for key,title in [('unadjusted_tb','Imported TB'),('adjusted_tb','Accepted TB'),('adjustments','Accepted entries')]:
+            data=p['audit']['report'][key]
+            if data: rows[title]=[list(data[0])]+[[row[k] for k in data[0]] for row in data]
+        rows['Import evidence']=[[a,b['category'],b['evidence']] for a,b in p['audit']['confirmation']['tax_account_mapping'].items()]
+    for i in range(21):
+        if i not in r["have"]:
+            rows["Statements"][1+i][2]=None
+            if not v[i]: rows["Statements"][1+i][3]=None
+    for i in (19,20):
+        if i not in r["have"]:rows["Adjustments"][i-17][1]=None
+    if not {0,1,2}<=set(r["have"]):
+        rows["Adjustments"][1][1]=None
+        for name in ("Tax calculations","Entity comparison","Planning"):
+            for record in rows[name][1:]: record[2 if name!="Entity comparison" else 1]=None
     if kind == "pdf":
         return pdf(rows)
     out = io.BytesIO()
@@ -595,7 +640,7 @@ def pdf(rows):
                 ("0 .34 .22" if bold else ".1 .16 .15")
                 + f" rg BT /F1 {11 if bold else 9} Tf 42 {695-16*n} Td ({esc(s)}) Tj ET\n"
             )
-        stream += f"BT /F1 9 Tf 42 32 Td (Educational draft  /  Not for filing                               {i+1} of {len(pages)}) Tj ET\n"
+        stream += f"BT /F1 9 Tf 42 32 Td (DRAFT — EDUCATIONAL SIMULATION — NOT FOR FILING                               {i+1} of {len(pages)}) Tj ET\n"
         obj.extend(
             [
                 f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents {5+2*i} 0 R >>",
@@ -621,6 +666,20 @@ def route(path, raw):
     if len(raw) > 6000000:
         raise ValueError("Project exceeds the local limit.")
     p = json.loads(raw)
+    if path in ("/lab/course","/lab/load","/lab/transfer","/lab/rules","/lab/secure-run"):
+        from exchange import ingest, transfer, package, check_private
+        if path.endswith('/course'): return package()
+        if path.endswith('/load'):return ingest(p)
+        if path.endswith('/transfer'):return transfer(p['audit'],p['approvals'])
+        if path.endswith('/rules'):return select(p['year'],p['jur'])
+        check_private(p)
+        return run(p)
+    if path == "/lab/treatment":
+        book=money(p["book"])
+        k=p["kind"]
+        if k not in (0,1,2): raise ValueError("Check treatment")
+        tax=[rnd(book*D(policy["meal_fraction"])),D(0),money(p["tax"]) if k==2 else None][k]
+        return dict(cat=20 if k==2 else 19,value=str(book-tax),tax=str(tax),rule=["IRC 274","IRC 162(f)","External depreciation"][k])
     if path == "/lab/import":
         return extract(p)
     if path == "/lab/run":

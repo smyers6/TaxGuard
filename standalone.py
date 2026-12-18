@@ -49,7 +49,8 @@ html = (
     .read_text()
     .replace("favicon.svg", "data:image/svg+xml;base64," + enc(root / "favicon.svg"))
 )
-for img in ["icon.png", "social.png"]:
+html=html.replace('<meta property="og:image" content="social.png">','')
+for img in ["icon.png"]:
     html = html.replace(img, "data:image/png;base64," + enc(root / img))
 html = html.replace(
     '<link rel="stylesheet" href="style.css" />', "<style>" + css + "</style>"

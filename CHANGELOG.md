@@ -1,3 +1,11 @@
+# Education 2025 release candidate · 2026-12-18
+
+[Detailed changes, validation and publication gates](docs/education-release.md)
+
+- Added federal rules snapshot, source traces and six workspace areas.
+- Added controlled AuditGuard transfer, training document review, versioned workpapers and temporary sessions.
+- Added a lazy hosted worker, compressed assets and a portable HTML build.
+
 # Changelog
 ## 1.0.0
 - Initial educational 2025 domestic C corporation screening engine, book-to-tax adjustments, limited first-year MACRS, regular tax and nine-sheet workpapers.

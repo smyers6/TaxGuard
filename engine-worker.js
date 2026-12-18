@@ -22,7 +22,7 @@ self.onmessage = ({ data: m }) => {
       const py = await (runtime ??= start());
       py.globals.set("request_path", m.path);
       py.globals.set("request_raw", m.raw ?? null);
-      if (m.path.startsWith("/api/export/")||["/lab/pdf","/lab/xlsx"].includes(m.path)) {
+      if (m.path.startsWith("/api/export/")||["/lab/pdf","/lab/xlsx","/lab/star/pdf","/lab/star/xlsx"].includes(m.path)) {
         const proxy = py.runPython("dispatch(request_path, request_raw)");
         const bytes = proxy.toJs();
         proxy.destroy();
